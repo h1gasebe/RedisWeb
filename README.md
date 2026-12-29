@@ -1,6 +1,6 @@
 # RedisWeb
 
-![RedisWeb demo with an interactive sculpture of twisted red plates](docs/redisweb.png)
+![RedisWeb demo with an interactive sculpture of twisted red plates](docs/redisweb-preview-en.png)
 
 [Русский](README.ru.md) · [Sources](docs/SOURCES.md) · [Validation and publication](docs/RELEASE.md) · [MIT License](LICENSE)
 

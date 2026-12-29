@@ -16,7 +16,7 @@ scripts/expect.mjs scripts/frames.mjs scripts/kit.mjs
 scripts/diff.mjs scripts/inspect.mjs scripts/io.mjs scripts/palette.mjs scripts/rw.mjs
 """.split()
 EXTRA = """
-docs/redisweb.png
+docs/redisweb-preview-en.png
 .gitignore LICENSE README.md README.ru.md docs/RELEASE.md docs/SOURCES.md package.json package-lock.json
 tests/core.mjs tests/effects.mjs tests/expect.mjs tests/kit.mjs tests/blender_profile.py
 tools/install.mjs tools/check.mjs tools/blender-smoke.py tools/package.py

@@ -1,6 +1,6 @@
 # RedisWeb
 
-![Демосайт RedisWeb с интерактивной 3D-скульптурой из красных пластин](docs/redisweb.png)
+![Демосайт RedisWeb с интерактивной 3D-скульптурой из красных пластин](docs/redisweb-preview-en.png)
 
 [English](README.md) · [Первоисточники](docs/SOURCES.md) · [Проверка и выпуск](docs/RELEASE.md) · [Лицензия MIT](LICENSE)
 
