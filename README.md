@@ -1,5 +1,7 @@
 # RedisWeb
 
+![RedisWeb demo with an interactive sculpture of twisted red plates](docs/redisweb.png)
+
 [Русский](README.ru.md) · [Sources](docs/SOURCES.md) · [Validation and publication](docs/RELEASE.md) · [MIT License](LICENSE)
 
 An autonomous agent skill for immersive website redesign. RedisWeb preserves brand identity, business flows and locked copy while directing one expressive site with interactive 3D, spatial scrolling, original sound design and mobile choreography. It also works on new sites. A plan-only request stays a plan.
