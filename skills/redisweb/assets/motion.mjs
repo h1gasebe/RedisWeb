@@ -105,7 +105,9 @@ export function horizontalGallery(section, stage, rail, {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)')
   const events = new AbortController()
   const original = [section.style.height, rail.style.transform, section.getAttribute('data-pinned')]
-  let sequence, span = 0, width = 0, mounted = false, disposed = false
+  let sequence, span = 0, progress = 0, mounted = false, disposed = false, initialized = false
+  function report(value) { progress = value; onProgress(value) }
+  function measureSpan() { return Math.max(0, rail.scrollWidth - stage.clientWidth) }
   function restore() {
     sequence?.destroy()
     sequence = null
@@ -116,25 +118,36 @@ export function horizontalGallery(section, stage, rail, {
   }
   function update() {
     if (disposed) return
-    width = stage.clientWidth
-    span = Math.max(0, rail.scrollWidth - width)
+    span = measureSpan()
     const active = span > 1 && wide.matches && !reduced.matches
+    // Transfer the visible item only while the reader is at the sticky stage.
+    // A media change above or below the viewport must never navigate the page.
+    const switching = initialized && active !== mounted
+    const rect = switching && stage.getBoundingClientRect()
+    const anchored = switching && Math.abs(rect.top) <= 1 && rect.bottom > 0
+    initialized = true
     if (active && !mounted) {
       stage.scrollLeft = 0
       section.setAttribute('data-pinned', '')
       sequence = scrollScene(section, p => {
         rail.style.transform = 'translate3d(' + (-span * p) + 'px,0,0)'
-        onProgress(p)
+        report(p)
       }, { stage })
-    } else if (!active && mounted) restore()
+    } else if (!active && mounted) {
+      restore()
+      span = measureSpan()
+      stage.scrollTo({ left: span * progress, behavior: 'instant' })
+      if (anchored) window.scrollBy({ top: stage.getBoundingClientRect().top - rect.top, behavior: 'instant' })
+    }
     mounted = active
     if (mounted) {
       section.style.height = (stage.offsetHeight + span) + 'px'
       sequence.refresh()
+      if (anchored) sequence.seek(progress, false)
     } else nativeProgress()
   }
   function nativeProgress() {
-    if (!mounted) onProgress(span ? clamp(stage.scrollLeft / span) : 0)
+    if (!mounted) report(span ? clamp(stage.scrollLeft / span) : 0)
   }
   function go(index, animate = true) {
     if (disposed) return

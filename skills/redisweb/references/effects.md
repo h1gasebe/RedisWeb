@@ -2,7 +2,18 @@
 
 Include the [RedisWeb MIT notice](../LICENSE) when distributing these modules, including in bundled builds.
 
-Use these as small source modules. Copy chosen files from `assets/` to a project directory such as `src/redisweb/`. Preserve filenames and relative imports. The examples below run from a sibling of that directory in a client entry point after DOM mount. Each scene should have a named owner for setup and cleanup. Return cleanup functions to the framework's unmount hook.
+## Add modules to a project
+
+Run from the target project root. Replace `<RW>` with the absolute skill directory. Select one name or a comma-separated list without spaces.
+
+```sh
+node "<RW>/scripts/kit.mjs" src/redisweb scene,interactions --dry-run
+node "<RW>/scripts/kit.mjs" src/redisweb scene,interactions
+```
+
+The JSON report lists the requested modules, output paths, file status and external npm requirements. This example includes `motion.mjs` and `LICENSE` automatically. Resolve `three` via the project's own toolchain. The command installs no packages. Repeating it keeps identical files. A conflict or linked path stops the copy before writing. Choose another directory and merge manually if local modules were customized.
+
+The examples below run from a sibling of `src/redisweb/` in a client entry point after DOM mount. Each scene should have a named owner for setup and cleanup. Return cleanup functions to the framework's unmount hook.
 
 | Module | Imports | Responsibility |
 |---|---|---|
@@ -35,7 +46,7 @@ Position a lightweight poster under an initially hidden canvas. For transparent 
 ```js
 import { scrollScene, segment } from './redisweb/motion.mjs'
 import { dragTurn } from './redisweb/interactions.mjs'
-import { mountScene, fly, explode } from './redisweb/scene.mjs'
+import { mountScene, fly, fitSubject, explode } from './redisweb/scene.mjs'
 
 export function mountProduct({ section, stage, canvas, poster, grip, scene, camera, rig, lid }) {
   const framing = fly(camera, [
@@ -44,6 +55,7 @@ export function mountProduct({ section, stage, canvas, poster, grip, scene, came
     { at: 1, eye: [0, .6, 6], target: [0, .4, 0], fov: 38 }
   ])
   const spread = explode([{ node: lid, delta: [0, 1, 0], radians: Math.PI / 3 }])
+  const fit = fitSubject(camera, rig, { padding: 1.08 })
   const base = rig.rotation.y
   let p = 0, yaw = 0
   const view = mountScene(canvas, {
@@ -52,6 +64,7 @@ export function mountProduct({ section, stage, canvas, poster, grip, scene, came
       framing(p)
       rig.rotation.y = base + p * Math.PI + yaw
       spread(segment(p, .25, .79))
+      fit()
       return false
     },
     onFailure(error) { poster.hidden = false; console.warn(error) }
@@ -76,6 +89,10 @@ export function mountProduct({ section, stage, canvas, poster, grip, scene, came
   }
 }
 ```
+
+`fitSubject` checks each visible mesh's bounding sphere after the camera path, rotation and lid movement. Use an unscaled perspective camera and a product-only group. Keep lighting, environment and floor outside it. Update bounds after changing vertices or instance poses. For complex animated assets pass a few simple proxy meshes covering their full motion. Check the framing with the lid open, including at the narrowest viewport.
+
+For a deliberate close-up, author the tight camera keyframes in `fly` and replace `fit()` with `fit(1 - segment(p, .35, .48) + segment(p, .65, .78))`. This fades out the automatic pullback for the close-up, then restores it. `fit(0)` leaves the directed shot untouched. Always apply the absolute camera path first to avoid carrying a previous correction into another frame.
 
 Provide a focusable, named rotation control and document arrow keys and Home. Preserve pinch zoom and native page scroll. For imported animation use `const clip = scrubClip(root, animation)`, then `clip.seek(progress)` inside the draw callback and `clip.destroy()` on teardown. Check loop seams in both directions. Use `disposeTree(root)` only when all geometry, materials and texture maps are exclusively owned by this scene. Dispose shader uniforms, environments, render targets, loaders and post-processing resources separately.
 

@@ -15,7 +15,7 @@ python -m pip install Pillow
 python tests/blender_profile.py
 ```
 
-The static check covers entry files, internal document links and catalog integrity. The Node tests work in temporary folders. They exercise portable installation, local memory and file snapshots, a changed logo, loopback browser captures, visual differences, reverse motion, Three.js transforms, shader rendering and a silent audio graph. Allow local loopback for Chromium. Use an environment with WebGL support. A passing run gives no evidence about the sound of a future mix or performance on a real phone.
+The static check covers entry files, internal document links and catalog integrity. The Node tests exercise portable installation, safe module copying, memory recovery, logo changes, responsive scenes, shader rendering and a silent audio graph. They also verify that browser review detects missing controls, altered text, stalled motion and absent fallback imagery. Allow local loopback for Chromium. Use an environment with WebGL support. A passing run gives no evidence about the sound of a future mix or performance on a real phone.
 
 For a separate native check use `python tools/blender-smoke.py` with Blender on PATH. It generates an object, imports it, saves three views and verifies round-trip export in temporary storage. Alternatively, `python tools/blender-smoke.py --temporary-bpy` downloads the Python module for Blender 5.2.6 and its dependencies. Use a supported Python and platform with binary wheels. This option was tested on Windows with Python 3.13. Budget several hundred MB and network access. The temporary directory is cleaned on completion.
 

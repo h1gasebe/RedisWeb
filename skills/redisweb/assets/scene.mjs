@@ -61,6 +61,49 @@ export function fly(camera, keys) {
   }
 }
 
+// Run after the absolute camera pose and articulation for each frame.
+// Translating the eye backwards preserves the shot's direction and lens settings.
+export function fitSubject(camera, subject, { padding = 1.06 } = {}) {
+  if (!camera.isPerspectiveCamera || !subject?.isObject3D || !Number.isFinite(padding) || padding < 1) {
+    throw new TypeError('Expected a perspective camera, a subject and padding >= 1')
+  }
+  const frustum = new T.Frustum(), sphere = new T.Sphere(), view = new T.Matrix4()
+  let retreat, depth
+  function measure(node) {
+    if (!node.isMesh) return
+    const source = node.isInstancedMesh || node.isSkinnedMesh ? node : node.geometry
+    if (!source.boundingSphere) source.computeBoundingSphere()
+    if (source.boundingSphere.isEmpty()) return
+    view.multiplyMatrices(camera.matrixWorldInverse, node.matrixWorld)
+    sphere.copy(source.boundingSphere).applyMatrix4(view)
+    const radius = sphere.radius * padding
+    depth = Math.max(depth, radius - sphere.center.z)
+    for (const plane of frustum.planes) {
+      // In camera space every plane except the far plane faces toward -Z.
+      if (plane.normal.z >= 0) continue
+      retreat = Math.max(retreat, (radius - plane.distanceToPoint(sphere.center)) / -plane.normal.z)
+    }
+  }
+  return (strength = 1) => {
+    if (strength <= 0) return 0
+    retreat = depth = 0
+    subject.updateWorldMatrix(true, true)
+    camera.updateWorldMatrix(true, false)
+    frustum.setFromProjectionMatrix(camera.projectionMatrix)
+    subject.traverseVisible(measure)
+    const offset = retreat * clamp(strength)
+    if (depth + offset >= camera.far) {
+      camera.far = (depth + offset) * 1.05
+      camera.updateProjectionMatrix()
+    }
+    if (offset > 0) {
+      camera.translateZ(offset)
+      camera.updateWorldMatrix(true, false)
+    }
+    return offset
+  }
+}
+
 export function scrubClip(root, clip) {
   const mixer = new T.AnimationMixer(root)
   const action = mixer.clipAction(clip)

@@ -6,7 +6,15 @@ An autonomous agent skill for immersive website redesign. RedisWeb preserves bra
 
 ## Install
 
-Download this repository or extract the source archive. From its root, with Node.js 20+ installed, run
+Install for all Codex projects with Node.js, Git and the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md).
+
+```sh
+npx skills add h1gasebe/RedisWeb --skill redisweb -g -a codex
+```
+
+Omit `-g` to install in the current project. Review any existing local customizations before replacing a skill.
+
+Alternatively, download the [skill ZIP](https://github.com/h1gasebe/RedisWeb/raw/main/downloads/RedisWeb-skill.zip) or extract the [source ZIP](https://github.com/h1gasebe/RedisWeb/raw/main/downloads/RedisWeb-source.zip). With Node.js 20+ installed, run this from the source folder.
 
 ```sh
 node tools/install.mjs --codex
@@ -28,6 +36,9 @@ For another Agent Skills host use `node tools/install.mjs --to /path/to/skills` 
 
 ## Inside the skill
 
+- Copy selected motion, scene and sound modules with `kit.mjs`. Preview files and dependency requirements first. The tool preserves conflicting local changes.
+- Keep the object in frame at phone widths, preserve gallery position across responsive transitions and compose pointer motion with existing CSS transforms.
+- Check visible text, links and action targets against project-specific expectations. Review a contact sheet of forward and reverse frames and inspect stalled scenes or missing fallback images. Resume from saved evidence after an interruption.
 - A searchable catalog of 220 design links. The original 30 have preview evidence. The 190 additional listings are leads for fresh research. There is no bundled media.
 - Reusable ES modules for native scroll, gestures, adaptive Three.js scenes, 12 physical material presets, 10 shader transitions and audio layers. See [integration recipes](skills/redisweb/references/effects.md).
 - [3D pipeline](skills/redisweb/references/blender.md) for bodies of revolution from profiles or masks, silhouette inspection and Blender GLB verification. Complex geometry requires actual modeling.

@@ -49,7 +49,7 @@ try{
     return colors.map(({rgb,...rest})=>rest)
   },'data:image/'+mime+';base64,'+data.toString('base64'))
   if(!colors.length)throw Error('No opaque colors detected. Inspect the mark manually.')
-  const result={hash,changed:!!old.hash && old.hash!==hash,colors,review:'Check backplates, monochrome marks and small accents visually. Validate final composite contrast.'}
+  const result={hash,changed:!!old.hash && old.hash!==hash,colors,sampledAt:new Date().toISOString(),review:'Check backplates, monochrome marks and small accents visually. Validate final composite contrast.'}
   save(file,result)
   print(result)
 }finally{await browser.close()}

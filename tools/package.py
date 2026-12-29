@@ -12,11 +12,12 @@ assets/audio.mjs assets/interactions.mjs assets/motion.mjs assets/scene.mjs asse
 references/blender.md references/catalog.json references/direction.md references/effects.md
 references/experience.md references/operations.md references/preservation.md references/review.md
 scripts/blender/profile.py scripts/blender/verify_blender.py
+scripts/expect.mjs scripts/frames.mjs scripts/kit.mjs
 scripts/diff.mjs scripts/inspect.mjs scripts/io.mjs scripts/palette.mjs scripts/rw.mjs
 """.split()
 EXTRA = """
 .gitignore LICENSE README.md README.ru.md docs/RELEASE.md docs/SOURCES.md package.json package-lock.json
-tests/core.mjs tests/effects.mjs tests/blender_profile.py
+tests/core.mjs tests/effects.mjs tests/expect.mjs tests/kit.mjs tests/blender_profile.py
 tools/install.mjs tools/check.mjs tools/blender-smoke.py tools/package.py
 """.split()
 

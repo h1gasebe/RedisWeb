@@ -26,6 +26,25 @@ function changes(){
 function commit(){
   save(file,s)
 }
+function evidence(){
+  const dir=path.join(workspace,'reviews')
+  const recent=fs.existsSync(dir)?fs.readdirSync(dir,{withFileTypes:true})
+    .filter(e=>e.isDirectory()&&/^\d{4}-\d{2}-\d{2}T/.test(e.name))
+    .map(e=>e.name).sort().reverse().slice(0,3):[]
+  const reviews=recent.map(name=>{
+    const folder=path.join(dir,name)
+    const report=path.join(folder,'report.json')
+    const data=read(report,{})
+    const runs=data.runs||[]
+    return {report,mode:data.mode,complete:data.complete===true,
+      frames:runs.reduce((n,r)=>n+r.frames.length,0),
+      sheets:runs.filter(r=>r.sheet).map(r=>path.join(folder,path.basename(r.sheet))),
+      issueCount:data.issues?.length||0,issues:data.issues?.slice(0,5)||[]}
+  })
+  const file=path.join(workspace,'palette.json')
+  const mark=read(file,null)
+  return {reviews,palette:mark?{file,changed:mark.changed,colors:mark.colors.map(c=>c.hex),sampledAt:mark.sampledAt}:null}
+}
 function checkpoint(freeze){
   const [phase,done,next,...files]=argv
   const entry={id:id(),phase:required(phase,'phase'),done:required(done,'evidence or result'),next:required(next,'next step'),files:[]}
@@ -79,7 +98,7 @@ function refs(){
 function main(){
   switch(cmd){
     case 'doctor': return doctor()
-    case 'status':return print({workspace,global:read(prefs,{}),project:s.preferences,last:s.history.slice(-4),approved:s.approved,changes:changes(),recentDirections:read(ledger,[]).slice(-3),addedReferences:s.references.length})
+    case 'status':return print({workspace,global:read(prefs,{}),project:s.preferences,last:s.history.slice(-4),approved:s.approved,changes:changes(),recentDirections:read(ledger,[]).slice(-3),addedReferences:s.references.length,...evidence()})
     case 'checkpoint':return checkpoint(false)
     case 'freeze':return checkpoint(true)
     case 'unfreeze':{

@@ -4,6 +4,8 @@ Use the absolute skill directory in place of `<RW>`. In a repository checkout th
 
 ## State and recovery
 
+`status` includes the latest logo swatches and three most recent browser reviews, even before a manual checkpoint. Look at `report`, `complete`, `issueCount` and `sheets`. A partial run may have frames and no overview. Inspect a frame before deciding whether to reuse that work. The palette change flag compares the two most recent samples. A new logo may need its own checkpoint after applying the palette.
+
 ```sh
 node "<RW>/scripts/rw.mjs" doctor
 node "<RW>/scripts/rw.mjs" status

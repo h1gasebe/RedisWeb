@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises'
 import { chromium } from 'playwright'
 import * as T from 'three'
 import { track, segment, damp } from '../skills/redisweb/assets/motion.mjs'
-import { finishes, material, adaptiveDetail, fly, explode, scrubClip, disposeTree } from '../skills/redisweb/assets/scene.mjs'
+import { finishes, material, adaptiveDetail, fly, fitSubject, explode, scrubClip, disposeTree } from '../skills/redisweb/assets/scene.mjs'
 
 test('motion scrubs backwards and damping is independent of sample rate', () => {
   const pos = track([[0, -3], [.6, 9], [1, 0]])
@@ -46,6 +46,47 @@ test('camera, part transforms and clips restore the initial state', () => {
   assert.equal(detail.value.name, 'high')
 })
 
+test('phone framing covers an opening lid, keeps reverse poses and permits directed closeups', () => {
+  const camera = new T.PerspectiveCamera(40, 1, .1, 8)
+  const rig = new T.Group()
+  const body = new T.Mesh(new T.BoxGeometry(2, 2, 2))
+  const lid = new T.Mesh(new T.BoxGeometry(2, .2, 2))
+  lid.position.y = 1.1
+  rig.add(body, lid)
+  const flyTo = fly(camera, [
+    { at: 0, eye: [0, .3, 5], target: [0, 0, 0], fov: 40 },
+    { at: .6, eye: [3, 2, 4], target: [0, .3, 0], fov: 36 },
+    { at: 1, eye: [0, .6, 6], target: [0, .4, 0], fov: 38 }
+  ])
+  const open = explode([{ node: lid, delta: [0, 1, 0], radians: Math.PI / 3 }])
+  const fit = fitSubject(camera, rig, { padding: 1.08 })
+  for (const [width, height] of [[320,568], [390,844], [1440,900]]) {
+    camera.aspect = width / height
+    camera.updateProjectionMatrix()
+    const poses = new Map()
+    for (const p of [0, .6, 1, .6, 0]) {
+      flyTo(p)
+      rig.rotation.y = Math.PI * p
+      open(segment(p, .25, .79))
+      const authored = camera.position.clone()
+      assert.equal(fit(0), 0)
+      assert.ok(camera.position.equals(authored))
+      const distance = fit()
+      if (width < 400) assert.ok(distance > 0)
+      if (poses.has(p)) assert.ok(camera.position.distanceTo(poses.get(p)) < 1e-8)
+      poses.set(p, camera.position.clone())
+      for (const mesh of [body, lid]) {
+        const vertices = mesh.geometry.attributes.position
+        for (let i=0; i<vertices.count; i++) {
+          const point = new T.Vector3().fromBufferAttribute(vertices,i).applyMatrix4(mesh.matrixWorld).project(camera)
+          assert.ok(point.toArray().every(n=>Math.abs(n)<1), 'clipped product at '+width+'px and '+p)
+        }
+      }
+    }
+  }
+  disposeTree(rig)
+})
+
 test('browser integration with local modules and synthetic silent audio', async t => {
   const browser = await chromium.launch({ args: ['--enable-unsafe-swiftshader'] })
   t.after(() => browser.close())
@@ -63,34 +104,67 @@ test('browser integration with local modules and synthetic silent audio', async 
     if (path !== '/') return route.abort()
     return route.fulfill({ contentType: 'text/html', body: `<!doctype html>
       <style>
-        body{margin:0} #s{height:100vh;overflow:auto} [data-pinned] #s{position:sticky;top:0;overflow:clip}
-        #r{display:flex;width:max-content} button{flex:none;width:900px;height:80px}
+        body{margin:0;overflow-anchor:none} #s{height:100vh;overflow:auto} [data-pinned] #s{position:sticky;top:0;overflow:clip}
+        #r{display:flex;width:max-content} button{flex:none;width:100vw;height:80px}
+        #hit{position:fixed;left:0;top:200px;width:200px;height:80px}
+        #layer{position:absolute;left:50%;width:200px;transform:translateX(-50%)}
         canvas{position:fixed;left:0;bottom:0;width:64px;height:64px}
       </style>
       <script type="importmap">{"imports":{"three":"/three.mjs"}}</script>
       <section><div id="s"><div id="r"><button>1</button><button>2</button><button>3</button></div></div></section>
+      <footer style="height:200vh"></footer>
+      <div id="hit"><span id="layer">Layer</span></div>
       <canvas></canvas>` })
   })
   await page.goto('https://effects.test/')
   await page.evaluate(async () => {
     const { horizontalGallery } = await import('/motion.mjs')
-    const { dragTurn } = await import('/interactions.mjs')
+    const { dragTurn, depthField } = await import('/interactions.mjs')
     window.railController = horizontalGallery(document.querySelector('section'), document.querySelector('#s'), document.querySelector('#r'), {
       desktop: '(min-width: 800px)', onProgress(p) { window.progress = p }
     })
     window.release = dragTurn(document.querySelector('button'), a => { window.angle = a })
+    window.clearDepth = depthField(document.querySelector('#hit'), [{ node: document.querySelector('#layer'), dx: 10 }])
   })
+  await page.mouse.move(195, 220)
+  await page.waitForFunction(() => document.querySelector('#layer').getBoundingClientRect().left > 8)
+  assert.ok((await page.locator('#layer').boundingBox()).x <= 10)
+  await page.mouse.move(350, 220)
+  await page.waitForFunction(() => document.querySelector('#layer').style.transform === '')
+  await page.mouse.move(195, 220)
+  await page.waitForFunction(() => document.querySelector('#layer').getBoundingClientRect().left > 8)
+  await page.evaluate(() => clearDepth())
+  assert.equal((await page.locator('#layer').boundingBox()).x, 0)
   await page.mouse.move(80, 30)
   await page.mouse.down()
   await page.mouse.move(300, 30)
   await page.mouse.up()
   await page.waitForFunction(() => window.angle > 1)
   await page.evaluate(() => { release(); railController.go(1, false) })
-  await page.waitForFunction(() => Math.abs(progress - .5) < .001)
+  await page.waitForFunction(() => progress === .5)
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.waitForFunction(() => !document.querySelector('[data-pinned]'))
+  await page.waitForFunction(() => document.querySelector('#s').scrollLeft === 900)
+  assert.equal(await page.evaluate(() => window.scrollY), 0)
+  await page.emulateMedia({ reducedMotion: 'no-preference' })
+  await page.waitForFunction(() => document.querySelector('[data-pinned]') && window.scrollY === 900)
+  await page.waitForFunction(() => Math.abs(document.querySelectorAll('button')[1].getBoundingClientRect().left) < 1)
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.waitForFunction(() => !document.querySelector('[data-pinned]') && document.querySelector('#s').scrollLeft === 390)
+  await page.setViewportSize({ width: 900, height: 600 })
+  await page.waitForFunction(() => document.querySelector('[data-pinned]') && window.scrollY === 900)
+  await page.waitForFunction(() => Math.abs(document.querySelectorAll('button')[1].getBoundingClientRect().left) < 1)
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.waitForFunction(() => !document.querySelector('[data-pinned]'))
   await page.evaluate(() => railController.go(2, false))
   await page.waitForFunction(() => progress === 1)
+  await page.evaluate(() => { document.querySelector('section').style.marginTop = '150vh' })
+  await page.emulateMedia({ reducedMotion: 'no-preference' })
+  await page.waitForFunction(() => document.querySelector('[data-pinned]'))
+  assert.equal(await page.evaluate(() => window.scrollY), 0)
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.waitForFunction(() => !document.querySelector('[data-pinned]'))
+  assert.equal(await page.evaluate(() => window.scrollY), 0)
   await page.evaluate(() => railController.destroy())
 
   const report = await page.evaluate(async () => {

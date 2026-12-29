@@ -16,6 +16,10 @@ Assign ink, surface, muted, brand, accent, action, focus, feedback and scene rol
 
 ## Avoid repeating a successful formula
 
+Test the concept by removing the brand name. A change in the product itself should still explain the transition. A lamp's articulated arm could steer a pool of light across material samples. A book's opening spine could move the camera from the cover to a page spread. Derive a different cause from this subject. Specify what a visitor learns, what they can do immediately, and how the reverse gesture restores the previous view. Discard effects that merely delay the action.
+
+At the first working pass, compare the actual opening shot at phone and desktop sizes. Check whether the eye reaches the object, the offer and the action in the intended order. Use the product silhouette and highlights to frame negative space for text. If the mark and copy compete with the brightest detail, alter the camera, crop or light before adding shadows and panels. Review the worst intermediate frame for collisions as well as the polished endpoints.
+
 Choose one sentence linking the central object to a user action. Compare it to recent authorized fingerprints. Inspect ten axes in the order used by `rw.mjs compare`. Prioritize the first six structural axes. When three or fewer of those axes change, inspect visual similarity and reconsider the composition, hierarchy or role of media. Recoloring a familiar split hero cannot make it a new direction. This is a prompt for judgment, never a quota. If the user's brand requires continuity, favor that.
 
 Set one spatial idea and a reason for the next screen. For an engineering supplier, an assembly can separate on scroll and reveal a comparison of replaceable parts. For a gallery, the camera can pass through a frame into an explorable exhibition. For a shop, a cutaway can clarify the product while price, variant controls and purchase remain usable. Avoid generic feature grids, decorative counters, unrelated floating objects and oversized slogans without an offer. Alternate intense reveals with quiet decision points.

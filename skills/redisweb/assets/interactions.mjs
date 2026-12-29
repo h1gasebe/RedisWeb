@@ -1,4 +1,4 @@
-import { clamp, damp, transform } from './motion.mjs'
+import { clamp, damp } from './motion.mjs'
 
 // Move a child layer while measuring the stationary hit target. A transformed
 // hit target can oscillate between pointerenter and pointerleave.
@@ -35,12 +35,26 @@ export function pointerField(hit, render, { smoothing = 95 } = {}) {
 }
 
 export function depthField(hit, layers) {
-  const originals = layers.map(({ node }) => node.style.transform)
-  const stop = pointerField(hit, (x, y) => layers.forEach(({ node, dx = 0, dy = 0, tilt = 0 }, i) => {
-    if (!x && !y) node.style.transform = originals[i]
-    else transform(node, { x: x * dx, y: y * dy, rx: -y * tilt, ry: x * tilt })
-  }))
-  return stop
+  const states = layers.map(({ node, dx = 0, dy = 0, tilt = 0 }) => {
+    let base, inline, priority
+    return (x, y) => {
+      if (!x && !y) {
+        if (base != null) node.style.setProperty('transform', inline, priority)
+        base = undefined
+        return
+      }
+      if (base == null) {
+        inline = node.style.transform
+        priority = node.style.getPropertyPriority('transform')
+        const computed = getComputedStyle(node).transform
+        base = computed === 'none' ? '' : computed
+      }
+      // Apply displacement in screen space, keeping the authored alignment.
+      node.style.setProperty('transform', 'translate3d(' + x * dx + 'px,' + y * dy + 'px,0) ' +
+        base + ' rotateX(' + -y * tilt + 'deg) rotateY(' + x * tilt + 'deg)', priority)
+    }
+  })
+  return pointerField(hit, (x, y) => states.forEach(render => render(x, y)))
 }
 export const magnetic = (hit, child, pull = 6) =>
   depthField(hit, [{ node: child, dx: pull, dy: pull }])
