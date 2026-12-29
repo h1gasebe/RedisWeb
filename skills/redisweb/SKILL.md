@@ -1,11 +1,14 @@
 ---
 name: redisweb
 description: "Build or radically redesign a website as an immersive, brand-specific 3D experience with experimental scrolling, original sound design and browser-tested interactions. Use for RedisWeb requests, Awwwards-style websites, interactive store redesigns and spatial product showcases. Keep ordinary bug fixes, small scoped changes and slide decks out of the full workflow."
+license: MIT
 metadata:
   version: "1.0.0"
 ---
 
 # RedisWeb
+
+When distributing RedisWeb runtime modules in a site, include the [MIT notice](LICENSE) in the distributed files or third-party notices.
 
 Respond in the user's language. Deliver **one working direction** with a memorable visual event. When explicitly asked only to discuss, plan or critique, stay in that mode. For a narrow edit, apply the relevant module and protect accepted work. User constraints take precedence over stylistic defaults.
 

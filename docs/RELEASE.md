@@ -21,7 +21,7 @@ For a separate native check use `python tools/blender-smoke.py` with Blender on 
 
 ## Prepare a release
 
-1. Check that the version in the skill, package manifest and lockfile agrees. Read the [source register](SOURCES.md). The project owner has yet to select a license for RedisWeb. Include their chosen terms in a root `LICENSE` before public distribution. Review any new third-party components separately.
+1. Check that the skill, package manifest and lockfile agree on the version. Keep the [MIT license](../LICENSE) identical in the repository root and the [standalone skill](../skills/redisweb/LICENSE). Read the [source register](SOURCES.md) and review any new third-party components separately.
 2. Run the tests above. Check the release tree for user files, secrets, private notes and media. Keep the website being redesigned outside the repository.
 3. Run `python tools/package.py <output-directory>` with an empty destination outside the source tree. It produces `RedisWeb-skill.zip` and `RedisWeb-source.zip`, validates each file against the input bytes and refuses to replace an archive. Check the printed SHA-256 values.
 4. Try the small package in a clean skills directory. Check `redisweb/SKILL.md` appears at one level and run `node redisweb/scripts/rw.mjs refs zoom` from its parent. In a fresh agent session ask for a plan only and confirm no target website files change. Verify the host can use the tools it advertises.
@@ -31,4 +31,4 @@ For a separate native check use `python tools/blender-smoke.py` with Blender on 
 
 В чистой копии выполните команды из первого раздела. Тесты браузера открывают временную локальную страницу. Проверка Blender запускается отдельно. Для варианта с `--temporary-bpy` понадобятся интернет и несколько сотен мегабайт свободного места.
 
-Перед публикацией выберите лицензию RedisWeb и сохраните её в корне как `LICENSE`. Сверьте версии и [источники](SOURCES.md). Команда `python tools/package.py <папка-для-архивов>` собирает архив навыка и архив исходников. Выберите пустую папку за пределами проекта. Проверьте установку в новом чате на запросе «Только план». Публикация на GitHub выполняется отдельно.
+Перед публикацией убедитесь, что [лицензия MIT](../LICENSE) в корне проекта совпадает с [копией в папке навыка](../skills/redisweb/LICENSE). Сверьте версии и [источники](SOURCES.md). Команда `python tools/package.py <папка-для-архивов>` собирает архив навыка и архив исходников. Выберите пустую папку за пределами проекта. Проверьте установку в новом чате на запросе «Только план». Публикация на GitHub выполняется отдельно.

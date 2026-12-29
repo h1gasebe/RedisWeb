@@ -34,8 +34,13 @@ for(const f of dirs){
   }
 }
 assert.match(read('SKILL.md'),/^---\r?\nname: redisweb\r?\ndescription: /)
-const version=JSON.parse(fs.readFileSync(path.join(root,'package.json'),'utf8')).version
+const {version,license}=JSON.parse(fs.readFileSync(path.join(root,'package.json'),'utf8'))
 const lock=JSON.parse(fs.readFileSync(path.join(root,'package-lock.json'),'utf8'))
+assert.equal(license,'MIT')
+assert.equal(lock.packages[''].license,license)
+assert.match(read('SKILL.md'),/^license: MIT$/m)
+assert.equal(read('LICENSE'),fs.readFileSync(path.join(root,'LICENSE'),'utf8'))
+assert.match(read('LICENSE'),/^MIT License\r?\n\r?\nCopyright \(c\) \d{4} h1gasebe/)
 assert.equal(lock.version,version)
 assert.equal(lock.packages[''].version,version)
 assert.ok(read('SKILL.md').includes('version: "'+version+'"'))

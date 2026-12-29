@@ -18,6 +18,7 @@ test('portable installation works in a fresh folder and preserves an existing co
   const installed=join(parent,'redisweb')
   const content=await fs.readFile(join(installed,'SKILL.md'),'utf8')
   assert.match(content,/name: redisweb/)
+  assert.deepEqual(await fs.readFile(join(installed,'LICENSE')),await fs.readFile(new URL('../LICENSE',import.meta.url)))
   const {stdout}=await exec(process.execPath,[join(installed,'scripts','rw.mjs'),'refs','zoom'],{
     cwd:dir,env:{...process.env,REDISWEB_HOME:join(dir,'private')}
   })

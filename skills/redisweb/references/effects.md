@@ -1,5 +1,7 @@
 # Browser effect recipes
 
+Include the [RedisWeb MIT notice](../LICENSE) when distributing these modules, including in bundled builds.
+
 Use these as small source modules. Copy chosen files from `assets/` to a project directory such as `src/redisweb/`. Preserve filenames and relative imports. The examples below run from a sibling of that directory in a client entry point after DOM mount. Each scene should have a named owner for setup and cleanup. Return cleanup functions to the framework's unmount hook.
 
 | Module | Imports | Responsibility |

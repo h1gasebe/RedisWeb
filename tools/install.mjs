@@ -19,8 +19,9 @@ const files=fs.readdirSync(source,{recursive:true})
 for(const entry of files){
   const st=fs.lstatSync(path.join(source,entry))
   if(st.isDirectory())continue
-  if(!st.isFile()||!/\.(md|yaml|mjs|json|py)$/.test(entry))throw Error('Unexpected packaged entry: '+entry)
+  if(!st.isFile()||(entry!=='LICENSE'&&!/\.(md|yaml|mjs|json|py)$/.test(entry)))throw Error('Unexpected packaged entry: '+entry)
 }
+if(!files.includes('LICENSE'))throw Error('Missing RedisWeb license')
 if(fs.existsSync(target)){
   console.error('Already exists. Existing files were left untouched: '+target)
   process.exit(2)

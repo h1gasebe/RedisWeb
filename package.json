@@ -1,6 +1,7 @@
 {
   "name": "redisweb-skill",
   "version": "1.0.0",
+  "license": "MIT",
   "private": true,
   "description": "Portable agent skill for interactive 3D website redesign",
   "type": "module",
