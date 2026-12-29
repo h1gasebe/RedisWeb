@@ -1,0 +1,4 @@
+interface:
+  display_name: "RedisWeb"
+  short_description: "Create immersive 3D websites and brand-led redesigns"
+  default_prompt: "Use $redisweb to redesign this site with interactive 3D, cinematic scrolling and verified business flows."

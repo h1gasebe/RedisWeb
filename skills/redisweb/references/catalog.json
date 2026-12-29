@@ -1,0 +1,3055 @@
+[
+  {
+    "title": "Delassus",
+    "url": "https://www.awwwards.com/inspiration/horizontal-navigation-slideshow-delassus",
+    "category": "scroll",
+    "tags": [
+      "fruit",
+      "3d",
+      "horizontal",
+      "slider"
+    ],
+    "note": "Let the next object peek in at one edge. Carry its dominant hue onto the stage as it takes over.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Gentlerain.ai",
+    "url": "https://www.awwwards.com/inspiration/vyf-gentlerain-ai",
+    "category": "immersive",
+    "tags": [
+      "depth",
+      "ai",
+      "scene"
+    ],
+    "note": "Exchange the foreground around a fixed camera target, then let the next focal point settle before introducing copy.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Antic",
+    "url": "https://www.awwwards.com/inspiration/scroll-parallax-interchain-antic-markting-website-2",
+    "category": "3d",
+    "tags": [
+      "layers",
+      "exploded-view",
+      "parallax"
+    ],
+    "note": "Separate a ring into stacked slices along one axis. Test whether the original silhouette remains legible at halfway.",
+    "evidence": "preview"
+  },
+  {
+    "title": "TAG Heuer Connected Calibre E4",
+    "url": "https://www.awwwards.com/inspiration/immersive-interactive-product-website",
+    "category": "product",
+    "tags": [
+      "watch",
+      "macro",
+      "camera"
+    ],
+    "note": "Pull from a material detail to the complete product, anchoring the camera to the feature that starts the shot.",
+    "evidence": "preview"
+  },
+  {
+    "title": "The Swell Gallery",
+    "url": "https://www.awwwards.com/inspiration/the-swell-gallery-parallax-effect-on-mousemove",
+    "category": "interactions",
+    "tags": [
+      "cursor",
+      "parallax",
+      "gallery"
+    ],
+    "note": "Apply smaller pointer offsets to distant images and keep the labels stationary. Cap travel near the viewport edge.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Dola",
+    "url": "https://www.awwwards.com/inspiration/dola-digital-wallet-and-1-click-checkout-buying",
+    "category": "interactions",
+    "tags": [
+      "checkout",
+      "wallet",
+      "product-ui"
+    ],
+    "note": "Use interface movement to connect an action to its resulting state. Preserve the main control through the handoff.",
+    "evidence": "preview"
+  },
+  {
+    "title": "All Together Cleanup",
+    "url": "https://www.awwwards.com/inspiration/all-together-cleanup-microsite-raising-awareness-of-plastic-waste",
+    "category": "immersive",
+    "tags": [
+      "3d",
+      "storytelling",
+      "environment"
+    ],
+    "note": "Thread a recognisable three-dimensional prop between type-led chapters, changing scale with its narrative importance.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Totem.earth",
+    "url": "https://www.awwwards.com/inspiration/totem-crypto-currency-floating-element",
+    "category": "3d",
+    "tags": [
+      "floating",
+      "depth",
+      "inertia"
+    ],
+    "note": "Let floating forms move on separate paths while sharing a common centre of gravity. Keep drift outside reading areas.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Squarespace Browser History",
+    "url": "https://www.awwwards.com/inspiration/squarespace-browser-history-campaign-renaissance-style-artwork",
+    "category": "cinematic",
+    "tags": [
+      "illustration",
+      "layers",
+      "depth"
+    ],
+    "note": "Organise foreground, figures and scenery into planes. Let a near shape mask the change of scene.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Moooi",
+    "url": "https://www.awwwards.com/inspiration/brand-experience-transition-moooi-com",
+    "category": "cinematic",
+    "tags": [
+      "interior",
+      "match-cut",
+      "zoom"
+    ],
+    "note": "Match a texture in close-up to a surface in a wider interior. Reveal scale by moving the camera back.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Peter Lindbergh",
+    "url": "https://www.awwwards.com/inspiration/peter-lindbergh-photos-gallery",
+    "category": "navigation",
+    "tags": [
+      "photography",
+      "gallery",
+      "archive"
+    ],
+    "note": "Keep one image sharp and dominant while neighbouring frames establish the direction of travel.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Drink Cann",
+    "url": "https://www.awwwards.com/inspiration/scroll-color-fade",
+    "category": "scroll",
+    "tags": [
+      "color",
+      "crossfade",
+      "contrast"
+    ],
+    "note": "Interpolate the background between chapter colours. Check text contrast at every midpoint and in reverse.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Niika",
+    "url": "https://www.awwwards.com/inspiration/niika-agency-portfolio",
+    "category": "typography",
+    "tags": [
+      "agency",
+      "display",
+      "3d"
+    ],
+    "note": "Pass large letterforms behind a sculptural subject. Keep identifying letters clear in the resting frame.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Collage",
+    "url": "https://www.awwwards.com/inspiration/scroll-navigation-collage",
+    "category": "navigation",
+    "tags": [
+      "index",
+      "collage",
+      "counter"
+    ],
+    "note": "Use a stable title index and a changing visual field. Connect the active item to its artwork by proximity.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Next Level Fairs",
+    "url": "https://www.awwwards.com/inspiration/mixing-horizontal-and-vertical-scroll",
+    "category": "scroll",
+    "tags": [
+      "horizontal",
+      "vertical",
+      "gallery"
+    ],
+    "note": "Switch from vertical reading into a lateral strip, cue the change with the next panel and release at either end.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Green Chameleon",
+    "url": "https://www.awwwards.com/inspiration/timeline-projects-green-chameleon",
+    "category": "navigation",
+    "tags": [
+      "timeline",
+      "portfolio",
+      "archive"
+    ],
+    "note": "Distribute project imagery around a central timeline. Make each date a direct route to its project.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Longshot Features",
+    "url": "https://www.awwwards.com/inspiration/horizontal-scroll-animated-illustrations-longshot-features",
+    "category": "scroll",
+    "tags": [
+      "horizontal",
+      "illustration",
+      "story"
+    ],
+    "note": "Set an illustration across the boundary of two panels and let the headline recede behind its leading edge.",
+    "evidence": "preview"
+  },
+  {
+    "title": "International Women’s Day",
+    "url": "https://www.awwwards.com/inspiration/image-gallery-canvas-navigation-international-womens-day",
+    "category": "navigation",
+    "tags": [
+      "canvas",
+      "gallery",
+      "pan"
+    ],
+    "note": "Build a navigable image field at several scales and give users a reliable way back to the full overview.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Stock Dutch Design — Projects",
+    "url": "https://www.awwwards.com/inspiration/stock-dutch-design-projects",
+    "category": "navigation",
+    "tags": [
+      "interior",
+      "gallery",
+      "expand"
+    ],
+    "note": "Grow a project photograph from its original bounds. Restore the exact list position when it closes.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Quechua Lookbook 2016",
+    "url": "https://www.awwwards.com/inspiration/quechua-lookbook-2016",
+    "category": "commerce",
+    "tags": [
+      "outdoor",
+      "lookbook",
+      "parallax"
+    ],
+    "note": "Carry a saturated product across two contrasting background planes, retaining the scale of its key features.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Diesel Bad Guide",
+    "url": "https://www.awwwards.com/inspiration/skim-slide",
+    "category": "scroll",
+    "tags": [
+      "slide",
+      "swipe",
+      "editorial"
+    ],
+    "note": "Alternate a brisk slide with a still interval where the next action is easy to locate.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Bite Toothpaste Bits",
+    "url": "https://www.awwwards.com/inspiration/scroll-triggered-underwater-animation",
+    "category": "immersive",
+    "tags": [
+      "water",
+      "particles",
+      "scroll"
+    ],
+    "note": "Move secondary objects more slowly than the main subject. Reduce particle density around the action area.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Brand Studio",
+    "url": "https://www.awwwards.com/inspiration/brand-studio-navigation",
+    "category": "navigation",
+    "tags": [
+      "studio",
+      "negative-space",
+      "index"
+    ],
+    "note": "Treat empty space as a motion corridor between the selected title and its preview.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Stock Dutch Design",
+    "url": "https://www.awwwards.com/sites/stockdutch-design",
+    "category": "immersive",
+    "tags": [
+      "interior",
+      "photography",
+      "spatial"
+    ],
+    "note": "Translate the pacing of a room tour into a gallery with irregular distances between image groups.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Freakshow Wine",
+    "url": "https://www.awwwards.com/inspiration/homepage-parallax-freakshow-wine",
+    "category": "scroll",
+    "tags": [
+      "illustration",
+      "depth",
+      "parallax"
+    ],
+    "note": "Arrange illustrated layers around a clear opening and check that near elements never cover the central action.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Missing",
+    "url": "https://www.awwwards.com/inspiration/webgl-3d-parallax-effect-missing",
+    "category": "webgl",
+    "tags": [
+      "refraction",
+      "3d",
+      "parallax"
+    ],
+    "note": "Confine refraction to the changing image plane, leaving navigation and important type undistorted.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Gucci Zumi",
+    "url": "https://www.awwwards.com/inspiration/scroll-triggered-animated-illustration-gucci-zumi",
+    "category": "product",
+    "tags": [
+      "fashion",
+      "illustration",
+      "shadow"
+    ],
+    "note": "Keep the product anchored while its illustrated setting changes. Let the contact shadow track each shift.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Gucci SS18",
+    "url": "https://www.awwwards.com/inspiration/illustrated-scroll-triggered-navigation-gucci-campaign",
+    "category": "cinematic",
+    "tags": [
+      "illustration",
+      "chapters",
+      "fashion"
+    ],
+    "note": "Give each illustrated layer its own travel distance and let one motif signal the move to the next chapter.",
+    "evidence": "preview"
+  },
+  {
+    "title": "Shape Studio",
+    "url": "https://www.awwwards.com/inspiration/image-effect-shape-studio",
+    "category": "webgl",
+    "tags": [
+      "studio",
+      "image-mask",
+      "frame"
+    ],
+    "note": "Change the picture and background inside a persistent frame while a fixed title preserves context.",
+    "evidence": "preview"
+  },
+  {
+    "title": "CANALS",
+    "url": "https://www.awwwards.com/inspiration/smooth-horizontal-navigation-canals",
+    "category": "scroll",
+    "tags": [
+      "horizontal",
+      "editorial",
+      "history"
+    ],
+    "note": "Move a coloured landscape sideways beneath edge-mounted navigation. Keep an accessible linear route to each stop.",
+    "evidence": "preview"
+  },
+  {
+    "title": "A call for help",
+    "url": "https://www.awwwards.com/sites/a-call-for-help",
+    "category": "3d",
+    "tags": [
+      "cause",
+      "projection",
+      "3d",
+      "webgl",
+      "microinteractions",
+      "three-js"
+    ],
+    "note": "Explore how a single silhouette could carry a call to action without obscuring it during rotation.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "Minoic Intelligence",
+    "url": "https://www.awwwards.com/sites/minoic-intelligence",
+    "category": "3d",
+    "tags": [
+      "ai",
+      "volume",
+      "3d",
+      "web-interactive",
+      "microinteractions"
+    ],
+    "note": "Consider turning an abstract service into one volume whose internal structure opens on scroll.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "Viziom",
+    "url": "https://www.awwwards.com/sites/viziom-1",
+    "category": "3d",
+    "tags": [
+      "branding",
+      "material",
+      "3d",
+      "blender",
+      "web-interactive"
+    ],
+    "note": "Compare the readability of an extruded mark in polished metal and a diffuse clay pass.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "Neuronic PRO - tPBM Helmet",
+    "url": "https://www.awwwards.com/sites/neuronic-pro-tpbm-helmet",
+    "category": "3d",
+    "tags": [
+      "health",
+      "helmet",
+      "3d",
+      "gestures-interaction",
+      "three-js"
+    ],
+    "note": "Inspect camera angles for revealing the relationship between the shell and internal fit.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "Vértigo Marketing",
+    "url": "https://www.awwwards.com/sites/vertigo-marketing",
+    "category": "3d",
+    "tags": [
+      "marketing",
+      "depth",
+      "3d",
+      "360",
+      "web-interactive",
+      "unusual-navigation",
+      "filters-and-effects",
+      "sound-audio",
+      "three-js"
+    ],
+    "note": "Look for a 3D focus change that hands attention from a brand symbol to a client project.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "HMG - Manufacturing Group",
+    "url": "https://www.awwwards.com/sites/hmg-manufacturing-group",
+    "category": "3d",
+    "tags": [
+      "industrial",
+      "assembly",
+      "3d",
+      "scrolling"
+    ],
+    "note": "Explore how an exploded component view can describe a manufacturing process in one gesture.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "Creative Design Masters",
+    "url": "https://www.awwwards.com/sites/creative-design-masters",
+    "category": "3d",
+    "tags": [
+      "education",
+      "scale",
+      "3d",
+      "gestures-interaction",
+      "film-tv",
+      "three-js"
+    ],
+    "note": "Plan a wide silhouette for the opening, then find one craft detail worth a close-up.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "Geoffrey Heckmann",
+    "url": "https://www.awwwards.com/sites/geoffrey-heckmann",
+    "category": "3d",
+    "tags": [
+      "portfolio",
+      "lighting",
+      "3d",
+      "web-interactive",
+      "experimental",
+      "three-js"
+    ],
+    "note": "Test a controlled rim light that separates personal work from a neutral studio backdrop.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "Air Race Championship — ARC",
+    "url": "https://www.awwwards.com/sites/air-race-championship-arc",
+    "category": "3d",
+    "tags": [
+      "sport",
+      "camera",
+      "3d",
+      "webgl",
+      "scrolling",
+      "typography",
+      "storytelling",
+      "three-js"
+    ],
+    "note": "Track an airborne subject along a banked curve. Keep nearby text level as the horizon turns.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "Shopify Live Globe 2026",
+    "url": "https://www.awwwards.com/sites/shopify-live-globe-2026",
+    "category": "physics",
+    "tags": [
+      "globe",
+      "data",
+      "3d",
+      "webgl",
+      "web-interactive",
+      "unusual-navigation",
+      "sound-audio",
+      "three-js"
+    ],
+    "note": "Map samples to a globe surface and fade points as they cross the far hemisphere.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "CLAWFOLIO",
+    "url": "https://www.awwwards.com/sites/clawfolio",
+    "category": "3d",
+    "tags": [
+      "portfolio",
+      "drag",
+      "3d",
+      "webgl",
+      "web-interactive",
+      "gestures-interaction",
+      "filters-and-effects",
+      "experimental",
+      "three-js"
+    ],
+    "note": "Compare free orbit with a short constrained turn that brings the next project into view.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "LightOrigins",
+    "url": "https://www.awwwards.com/sites/lightorigins",
+    "category": "3d",
+    "tags": [
+      "lighting",
+      "shadows",
+      "3d",
+      "storytelling"
+    ],
+    "note": "Examine whether moving a virtual light can reveal form while the camera remains still.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "DW BEBE PLANET",
+    "url": "https://www.awwwards.com/sites/dw-bebe-planet",
+    "category": "3d",
+    "tags": [
+      "miniature",
+      "orbit",
+      "3d",
+      "blender",
+      "webgl",
+      "web-interactive",
+      "gestures-interaction",
+      "storytelling",
+      "transitions",
+      "three-js"
+    ],
+    "note": "Consider an orbit around a miniature world. Make its first point of interest directly selectable.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "Lo que logró la IA en 2026",
+    "url": "https://www.awwwards.com/sites/lo-que-logro-la-ia-en-2026",
+    "category": "physics",
+    "tags": [
+      "ai",
+      "data",
+      "3d",
+      "webgl",
+      "web-interactive",
+      "storytelling",
+      "transitions",
+      "three-js"
+    ],
+    "note": "Explore whether clustered points could separate into yearly milestones with reversible motion.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/3d/"
+  },
+  {
+    "title": "Kube & Pill",
+    "url": "https://www.awwwards.com/sites/kube-pill",
+    "category": "3d",
+    "tags": [
+      "geometry",
+      "contrast",
+      "blender",
+      "web-interactive",
+      "unusual-navigation",
+      "sound-audio",
+      "experimental",
+      "three-js"
+    ],
+    "note": "Compare hard edges and soft curves under the same studio light before adding textures.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "Avrio",
+    "url": "https://www.awwwards.com/sites/avrio",
+    "category": "3d",
+    "tags": [
+      "model",
+      "detail",
+      "blender",
+      "typography"
+    ],
+    "note": "Study how a low-poly proxy can preserve the outline of a detailed foreground asset.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "The Manor",
+    "url": "https://www.awwwards.com/sites/the-manor",
+    "category": "3d",
+    "tags": [
+      "interior",
+      "travel",
+      "blender",
+      "unusual-navigation",
+      "sound-audio",
+      "experimental",
+      "three-js"
+    ],
+    "note": "Block out a threshold and a destination point to guide a camera through an interior.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "Decorate the Nettle / Ortica Christmas 2026",
+    "url": "https://www.awwwards.com/sites/decorate-the-nettle-ortica-christmas-2026",
+    "category": "3d",
+    "tags": [
+      "holiday",
+      "customization",
+      "blender",
+      "gestures-interaction",
+      "sound-audio",
+      "experimental",
+      "three-js"
+    ],
+    "note": "Plan attachment points for decorations. Snap an object to the nearest free slot on release.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "Andy's Portfolio",
+    "url": "https://www.awwwards.com/sites/andys-portfolio",
+    "category": "3d",
+    "tags": [
+      "portfolio",
+      "turntable",
+      "blender",
+      "unusual-navigation",
+      "sound-audio",
+      "experimental"
+    ],
+    "note": "Stage a personal project on a turntable and compare front, profile and three-quarter views.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "Spirit Fighter",
+    "url": "https://www.awwwards.com/sites/spirit-fighter",
+    "category": "3d",
+    "tags": [
+      "character",
+      "pose",
+      "blender",
+      "gestures-interaction"
+    ],
+    "note": "Test a distinct idle pose against a simple silhouette before introducing secondary motion.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "Rove",
+    "url": "https://www.awwwards.com/sites/rove-1",
+    "category": "3d",
+    "tags": [
+      "travel",
+      "camera",
+      "blender",
+      "film-tv"
+    ],
+    "note": "Explore a reveal through an aperture whose scale grows with the visitor's progress.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "konrad.design",
+    "url": "https://www.awwwards.com/sites/konrad-design",
+    "category": "3d",
+    "tags": [
+      "portfolio",
+      "model",
+      "blender",
+      "gestures-interaction",
+      "transitions"
+    ],
+    "note": "Consider sculpting a personal mark as a physical object that also serves as a page transition.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "The Aviator",
+    "url": "https://www.awwwards.com/sites/the-aviator",
+    "category": "3d",
+    "tags": [
+      "flight",
+      "prop",
+      "blender",
+      "microinteractions",
+      "transitions",
+      "experimental"
+    ],
+    "note": "Explore camera tracking around a moving vehicle. Maintain a stationary horizon during the approach.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "DISC™ — 3D CD Archive",
+    "url": "https://www.awwwards.com/sites/disctm-3d-cd-archive",
+    "category": "3d",
+    "tags": [
+      "archive",
+      "music",
+      "blender",
+      "experimental"
+    ],
+    "note": "Arrange discs around a common axis. Test whether a selected title stays legible as a disc turns.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "CEMIAR",
+    "url": "https://www.awwwards.com/sites/cemiar",
+    "category": "3d",
+    "tags": [
+      "lighting",
+      "material",
+      "blender"
+    ],
+    "note": "Separate glossy and matte regions with roughness maps instead of extra geometry.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "Ghost crew",
+    "url": "https://www.awwwards.com/sites/ghost-crew",
+    "category": "3d",
+    "tags": [
+      "team",
+      "scene",
+      "blender"
+    ],
+    "note": "Examine how a family of related props can share textures and still read as distinct characters.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "FUSIO® Refrigeration",
+    "url": "https://www.awwwards.com/sites/fusio-r-refrigeration",
+    "category": "3d",
+    "tags": [
+      "industrial",
+      "cutaway",
+      "blender",
+      "parallax"
+    ],
+    "note": "Explore a cutaway reveal of a cooling system with the outer housing remaining spatially anchored.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "Woodbase",
+    "url": "https://www.awwwards.com/sites/woodbase",
+    "category": "3d",
+    "tags": [
+      "furniture",
+      "material",
+      "blender"
+    ],
+    "note": "Compare the grain direction on adjoining faces before and after mesh simplification.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "Sony Walkman, 2026",
+    "url": "https://www.awwwards.com/sites/sony-walkman-2026",
+    "category": "3d",
+    "tags": [
+      "electronics",
+      "audio",
+      "blender"
+    ],
+    "note": "Align physical controls with focusable interface buttons and check their animation pivots.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "A Goose Tale",
+    "url": "https://www.awwwards.com/sites/a-goose-tale",
+    "category": "3d",
+    "tags": [
+      "story",
+      "character",
+      "blender"
+    ],
+    "note": "Test a short character gesture at the smallest display size before committing to detailed rigging.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/blender/"
+  },
+  {
+    "title": "FROST FURY",
+    "url": "https://www.awwwards.com/sites/frost-fury",
+    "category": "webgl",
+    "tags": [
+      "ice",
+      "refraction",
+      "3d",
+      "blender",
+      "webgl",
+      "web-interactive",
+      "filters-and-effects",
+      "experimental"
+    ],
+    "note": "Try limiting an icy refraction pass to silhouette edges to keep the centre crisp.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Palosanto",
+    "url": "https://www.awwwards.com/sites/palosanto",
+    "category": "webgl",
+    "tags": [
+      "material",
+      "grain",
+      "3d",
+      "webgl",
+      "scrolling",
+      "typography"
+    ],
+    "note": "Inspect how fine surface noise survives resizing and whether it shimmers at low resolution.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Pryzm",
+    "url": "https://www.awwwards.com/sites/pryzm",
+    "category": "webgl",
+    "tags": [
+      "prism",
+      "color",
+      "webgl",
+      "web-interactive",
+      "filters-and-effects"
+    ],
+    "note": "Experiment with prismatic highlights around a masked image while leaving type in the DOM.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "mentioned⁰⁶",
+    "url": "https://www.awwwards.com/sites/mentioned06",
+    "category": "webgl",
+    "tags": [
+      "studio",
+      "reveal",
+      "3d",
+      "webgl",
+      "scrolling",
+      "typography",
+      "storytelling",
+      "three-js"
+    ],
+    "note": "Look for a visual handoff between a WebGL intro and the first actionable project link.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Rahwan / Rahvan",
+    "url": "https://www.awwwards.com/sites/rahwan-rahvan",
+    "category": "webgl",
+    "tags": [
+      "narrative",
+      "depth",
+      "3d",
+      "webgl",
+      "scrolling",
+      "storytelling",
+      "three-js"
+    ],
+    "note": "Explore a depth mask that smoothly reveals the next story through the current one.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Junê",
+    "url": "https://www.awwwards.com/sites/june",
+    "category": "webgl",
+    "tags": [
+      "editorial",
+      "texture",
+      "3d",
+      "webgl",
+      "web-interactive",
+      "scrolling",
+      "microinteractions",
+      "storytelling",
+      "three-js"
+    ],
+    "note": "Compare a gently animated texture against static photography at the same crop.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Mayadweep",
+    "url": "https://www.awwwards.com/sites/mayadweep",
+    "category": "webgl",
+    "tags": [
+      "environment",
+      "fog",
+      "webgl",
+      "web-interactive",
+      "storytelling",
+      "experimental"
+    ],
+    "note": "Inspect layered atmospheric depth and test the transition to a clear foreground.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Route 66 - Centennial",
+    "url": "https://www.awwwards.com/sites/route-66-centennial",
+    "category": "webgl",
+    "tags": [
+      "travel",
+      "path",
+      "3d",
+      "webgl",
+      "web-interactive",
+      "typography",
+      "storytelling"
+    ],
+    "note": "Use distance along a route as a single parameter for the camera, landmarks and title changes.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Meraia Advent Calendar 2026",
+    "url": "https://www.awwwards.com/sites/meraia-advent-calendar-2026",
+    "category": "webgl",
+    "tags": [
+      "calendar",
+      "reveal",
+      "3d",
+      "blender",
+      "webgl",
+      "gestures-interaction",
+      "sound-audio",
+      "storytelling",
+      "experimental",
+      "three-js"
+    ],
+    "note": "Test independent reveals on a grid with a single shared texture atlas.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "MODE.",
+    "url": "https://www.awwwards.com/sites/mode-2",
+    "category": "webgl",
+    "tags": [
+      "composition",
+      "lighting",
+      "3d",
+      "webgl",
+      "scrolling",
+      "typography",
+      "three-js"
+    ],
+    "note": "Study directional shading that guides the eye toward an understated heading.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Capsulepoint",
+    "url": "https://www.awwwards.com/sites/capsulepoint",
+    "category": "webgl",
+    "tags": [
+      "aperture",
+      "mask",
+      "webgl",
+      "web-interactive",
+      "sound-audio",
+      "storytelling",
+      "experimental"
+    ],
+    "note": "Prototype a circular reveal that follows a selected point and expands into a chapter.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "STELA",
+    "url": "https://www.awwwards.com/sites/stela",
+    "category": "webgl",
+    "tags": [
+      "shader",
+      "scroll",
+      "3d",
+      "webgl",
+      "scrolling",
+      "storytelling",
+      "three-js"
+    ],
+    "note": "Compare scroll-driven texture displacement at slow and fast input speeds.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "SnowChamps",
+    "url": "https://www.awwwards.com/sites/snowchamps",
+    "category": "webgl",
+    "tags": [
+      "snow",
+      "particles",
+      "webgl",
+      "web-interactive",
+      "storytelling",
+      "three-js"
+    ],
+    "note": "Explore depth-sorted snow sprites with a fixed particle budget and protected reading zone.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Break the frame",
+    "url": "https://www.awwwards.com/sites/break-the-frame-2",
+    "category": "webgl",
+    "tags": [
+      "frame",
+      "transition",
+      "3d",
+      "webgl",
+      "web-interactive",
+      "scrolling",
+      "infinite-scroll",
+      "gestures-interaction"
+    ],
+    "note": "Plan a subject that appears to cross its image border via depth clipping.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "YYK",
+    "url": "https://www.awwwards.com/sites/yyk",
+    "category": "webgl",
+    "tags": [
+      "studio",
+      "motion",
+      "3d",
+      "blender",
+      "webgl",
+      "storytelling"
+    ],
+    "note": "Check whether stopping a shader at rest preserves the intended visual hierarchy.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "leonardopereira.com",
+    "url": "https://www.awwwards.com/sites/leonardopereira-com",
+    "category": "webgl",
+    "tags": [
+      "portfolio",
+      "cursor",
+      "webgl",
+      "web-interactive",
+      "typography",
+      "transitions"
+    ],
+    "note": "Sample a pointer trail at fixed time intervals so motion stays consistent across refresh rates.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "L'Odyssée Céleste",
+    "url": "https://www.awwwards.com/sites/lodyssee-celeste",
+    "category": "webgl",
+    "tags": [
+      "space",
+      "depth",
+      "3d",
+      "webgl",
+      "storytelling"
+    ],
+    "note": "Test soft star fields against a dark background with exact cutoffs for bright elements.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Michelangelus",
+    "url": "https://www.awwwards.com/sites/michelangelus",
+    "category": "webgl",
+    "tags": [
+      "art",
+      "sculpture",
+      "3d",
+      "webgl",
+      "typography",
+      "three-js"
+    ],
+    "note": "Use raking light across a digitally sculpted surface to make low-relief details legible.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Braz de Pina",
+    "url": "https://www.awwwards.com/sites/braz-de-pina",
+    "category": "webgl",
+    "tags": [
+      "creative",
+      "filter",
+      "3d",
+      "webgl",
+      "scrolling",
+      "parallax",
+      "transitions",
+      "experimental",
+      "three-js"
+    ],
+    "note": "Limit the displacement radius of a hover distortion so the neighbouring image remains stable.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "PORTALGL",
+    "url": "https://www.awwwards.com/sites/portalgl",
+    "category": "webgl",
+    "tags": [
+      "portal",
+      "camera",
+      "3d",
+      "webgl",
+      "web-interactive",
+      "infinite-scroll",
+      "storytelling",
+      "three-js"
+    ],
+    "note": "Compare camera motion through a portal with a cheaper stencil transition on mobile.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Recto / Verso",
+    "url": "https://www.awwwards.com/sites/recto-verso",
+    "category": "webgl",
+    "tags": [
+      "duplex",
+      "flip",
+      "webgl",
+      "scrolling",
+      "typography",
+      "storytelling",
+      "transitions",
+      "experimental",
+      "three-js"
+    ],
+    "note": "Use the front and back faces of a plane to show two sides of one story.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "LETTRA",
+    "url": "https://www.awwwards.com/sites/lettra",
+    "category": "webgl",
+    "tags": [
+      "letters",
+      "shader",
+      "webgl",
+      "typography",
+      "three-js"
+    ],
+    "note": "Measure how much lettering can deform before word recognition deteriorates.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "onsenSPA Niseko",
+    "url": "https://www.awwwards.com/sites/onsenspa-niseko",
+    "category": "webgl",
+    "tags": [
+      "water",
+      "spa",
+      "webgl",
+      "scrolling",
+      "typography"
+    ],
+    "note": "Explore a subtle reflected ripple that fades out when the visitor starts reading.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/webgl/"
+  },
+  {
+    "title": "Sidewaysss",
+    "url": "https://www.awwwards.com/sites/sidewaysss",
+    "category": "immersive",
+    "tags": [
+      "panorama",
+      "horizontal",
+      "360",
+      "experimental"
+    ],
+    "note": "Test a sideways panoramic pan with soft limits and a visible centred position.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/360/"
+  },
+  {
+    "title": "Inside the Burj Al Arab",
+    "url": "https://www.awwwards.com/sites/inside-the-burj-al-arab",
+    "category": "immersive",
+    "tags": [
+      "hotel",
+      "interior",
+      "360",
+      "parallax"
+    ],
+    "note": "Choose a consistent eye height for a room tour and identify a direct path to its overview.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/360/"
+  },
+  {
+    "title": "Window to Mars",
+    "url": "https://www.awwwards.com/sites/window-to-mars",
+    "category": "immersive",
+    "tags": [
+      "planetary",
+      "window",
+      "360"
+    ],
+    "note": "Compare an expansive horizon against the edge of a static viewing aperture.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/360/"
+  },
+  {
+    "title": "Seed Jewelry",
+    "url": "https://www.awwwards.com/sites/seed-jewelry",
+    "category": "immersive",
+    "tags": [
+      "jewelry",
+      "reflection",
+      "360"
+    ],
+    "note": "Rotate an object under a fixed highlight and check that its setting stays visible.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/360/"
+  },
+  {
+    "title": "Palace Skateboards",
+    "url": "https://www.awwwards.com/sites/palace-skateboards",
+    "category": "immersive",
+    "tags": [
+      "skate",
+      "retail",
+      "360"
+    ],
+    "note": "Consider a spatial showroom with links to individual product pages outside the panorama.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/360/"
+  },
+  {
+    "title": "Blunt Umbrellas",
+    "url": "https://www.awwwards.com/sites/blunt-umbrellas",
+    "category": "immersive",
+    "tags": [
+      "weather",
+      "mechanism",
+      "360"
+    ],
+    "note": "Rotate a canopy to reveal support details and preserve scale through the opening action.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/360/"
+  },
+  {
+    "title": "Louisiana Governor's Mansion",
+    "url": "https://www.awwwards.com/sites/louisiana-governors-mansion",
+    "category": "immersive",
+    "tags": [
+      "heritage",
+      "architecture",
+      "360",
+      "horizontal-layout"
+    ],
+    "note": "Arrange labelled viewpoints along a building tour and restore the previous viewpoint on return.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/360/"
+  },
+  {
+    "title": "The Watch",
+    "url": "https://www.awwwards.com/sites/the-watch",
+    "category": "immersive",
+    "tags": [
+      "watch",
+      "rotation",
+      "360",
+      "product"
+    ],
+    "note": "Compare full orbit with a dial-centred turn when displaying a small timepiece.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/360/"
+  },
+  {
+    "title": "Porsche Motorsport Hub",
+    "url": "https://www.awwwards.com/sites/porsche-motorsport-hub",
+    "category": "immersive",
+    "tags": [
+      "motorsport",
+      "camera",
+      "360"
+    ],
+    "note": "Explore a track overview that dives to driver height at the selected corner.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/360/"
+  },
+  {
+    "title": "Xray Concept by PathTech",
+    "url": "https://www.awwwards.com/sites/xray-concept-by-pathtech",
+    "category": "immersive",
+    "tags": [
+      "technology",
+      "cutaway",
+      "360"
+    ],
+    "note": "Vary material opacity while preserving camera alignment to show internal relationships.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/360/"
+  },
+  {
+    "title": "CoffeeTech®",
+    "url": "https://www.awwwards.com/sites/coffeetech-r",
+    "category": "immersive",
+    "tags": [
+      "coffee",
+      "hardware",
+      "360"
+    ],
+    "note": "Connect a machine detail to the stage of preparation it controls.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/360/"
+  },
+  {
+    "title": "Strahlborn - An Archival Saga",
+    "url": "https://www.awwwards.com/sites/strahlborn-an-archival-saga",
+    "category": "immersive",
+    "tags": [
+      "archive",
+      "panorama",
+      "360"
+    ],
+    "note": "Plan a return to the exact panorama orientation after opening a historical record.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/360/"
+  },
+  {
+    "title": "Bambootel Resorts",
+    "url": "https://www.awwwards.com/sites/bambootel-resorts",
+    "category": "scroll",
+    "tags": [
+      "travel",
+      "hotel",
+      "scrolling",
+      "storytelling"
+    ],
+    "note": "Move from a broad landscape to a room detail and return control before the booking link.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/scrolling/"
+  },
+  {
+    "title": "turademers.ro",
+    "url": "https://www.awwwards.com/sites/turademers-ro",
+    "category": "scroll",
+    "tags": [
+      "journey",
+      "index",
+      "scrolling",
+      "sound-audio",
+      "microinteractions",
+      "storytelling"
+    ],
+    "note": "Match a route marker to section offsets and retest after images change the document height.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/scrolling/"
+  },
+  {
+    "title": "Camille Tinon - Creative & Art Director",
+    "url": "https://www.awwwards.com/sites/camille-tinon-creative-art-director",
+    "category": "scroll",
+    "tags": [
+      "portfolio",
+      "career",
+      "scrolling",
+      "film-tv"
+    ],
+    "note": "Explore using the first scroll interval to reposition the byline as a persistent project index.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/scrolling/"
+  },
+  {
+    "title": "tile. [v 2.0]",
+    "url": "https://www.awwwards.com/sites/tile-v-2-0",
+    "category": "scroll",
+    "tags": [
+      "grid",
+      "transform",
+      "scrolling",
+      "storytelling"
+    ],
+    "note": "Test a repeating tile that grows into a full-bleed chapter without cropping the next action.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/scrolling/"
+  },
+  {
+    "title": "Khamsa",
+    "url": "https://www.awwwards.com/sites/khamsa",
+    "category": "scroll",
+    "tags": [
+      "editorial",
+      "chapter",
+      "scrolling",
+      "typography",
+      "storytelling"
+    ],
+    "note": "Give text-heavy chapters enough native scroll distance for a comfortable reading pause.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/scrolling/"
+  },
+  {
+    "title": "Color Coordinates",
+    "url": "https://www.awwwards.com/sites/color-coordinates",
+    "category": "scroll",
+    "tags": [
+      "color",
+      "palette",
+      "scrolling",
+      "experimental"
+    ],
+    "note": "Consider changing one palette variable at a time to isolate the effect of colour from layout changes.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/scrolling/"
+  },
+  {
+    "title": "VERSEATILE Studios",
+    "url": "https://www.awwwards.com/sites/verseatile-studios",
+    "category": "scroll",
+    "tags": [
+      "studio",
+      "work",
+      "scrolling",
+      "typography"
+    ],
+    "note": "Let a portfolio title travel to the margin as its featured artwork takes the centre.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/scrolling/"
+  },
+  {
+    "title": "Monolith",
+    "url": "https://www.awwwards.com/sites/monolith-2",
+    "category": "scroll",
+    "tags": [
+      "geometry",
+      "scale",
+      "scrolling"
+    ],
+    "note": "Test one large shape that changes scale across three sections while preserving the navigation rail.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/scrolling/"
+  },
+  {
+    "title": "Folio N°4.26",
+    "url": "https://www.awwwards.com/sites/folio-ndeg4-26",
+    "category": "scroll",
+    "tags": [
+      "portfolio",
+      "horizontal",
+      "horizontal-layout",
+      "experimental"
+    ],
+    "note": "Compare a continuous lateral strip to discrete snap stops with one project per stop.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/horizontal-layout/"
+  },
+  {
+    "title": "CDG Express, Brand Guidelines",
+    "url": "https://www.awwwards.com/sites/cdg-express-brand-guidelines",
+    "category": "scroll",
+    "tags": [
+      "branding",
+      "guidelines",
+      "horizontal-layout",
+      "parallax"
+    ],
+    "note": "Keep a live brand sample pinned while usage rules slide past horizontally.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/horizontal-layout/"
+  },
+  {
+    "title": "Animals in Crisis",
+    "url": "https://www.awwwards.com/sites/animals-in-crisis",
+    "category": "scroll",
+    "tags": [
+      "charity",
+      "illustration",
+      "horizontal-layout"
+    ],
+    "note": "Reveal successive illustrated habitats along one horizon. Provide an immediate path to the main action.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/horizontal-layout/"
+  },
+  {
+    "title": "Eightythree Design - Cologne",
+    "url": "https://www.awwwards.com/sites/eightythree-design-cologne",
+    "category": "scroll",
+    "tags": [
+      "agency",
+      "gallery",
+      "horizontal-layout"
+    ],
+    "note": "Explore variable panel widths based on project aspect ratios and derive travel from measured content.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/horizontal-layout/"
+  },
+  {
+    "title": "Journalist House",
+    "url": "https://www.awwwards.com/sites/journalist-house",
+    "category": "scroll",
+    "tags": [
+      "editorial",
+      "story",
+      "horizontal-layout"
+    ],
+    "note": "Test lateral reading order with both short and long article titles.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/horizontal-layout/"
+  },
+  {
+    "title": "Union Properties",
+    "url": "https://www.awwwards.com/sites/union-properties",
+    "category": "scroll",
+    "tags": [
+      "property",
+      "gallery",
+      "horizontal-layout"
+    ],
+    "note": "Give properties a consistent baseline while alternating interior and exterior image scales.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/horizontal-layout/"
+  },
+  {
+    "title": "BLR Music",
+    "url": "https://www.awwwards.com/sites/blr-music",
+    "category": "scroll",
+    "tags": [
+      "music",
+      "archive",
+      "horizontal-layout"
+    ],
+    "note": "Arrange releases along a horizontal timeline with direct links for keyboard users.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/horizontal-layout/"
+  },
+  {
+    "title": "Michelle Kaye - Fine Arts",
+    "url": "https://www.awwwards.com/sites/michelle-kaye-fine-arts",
+    "category": "scroll",
+    "tags": [
+      "art",
+      "portfolio",
+      "horizontal-layout"
+    ],
+    "note": "Pan across a sequence of framed artworks at a consistent gallery eye level.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/horizontal-layout/"
+  },
+  {
+    "title": "4C's ad. — Brush to Digital",
+    "url": "https://www.awwwards.com/sites/4cs-ad-brush-to-digital",
+    "category": "scroll",
+    "tags": [
+      "studio",
+      "process",
+      "horizontal-layout"
+    ],
+    "note": "Use a horizontal wipe to turn an analogue mark into its digital counterpart.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/horizontal-layout/"
+  },
+  {
+    "title": "Die PANKOW Zeitmaschine",
+    "url": "https://www.awwwards.com/sites/die-pankow-zeitmaschine",
+    "category": "scroll",
+    "tags": [
+      "history",
+      "timeline",
+      "horizontal-layout"
+    ],
+    "note": "Bind the visible year to real chapter positions and retain it when travelling backwards.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/horizontal-layout/"
+  },
+  {
+    "title": "KOTA Studio",
+    "url": "https://www.awwwards.com/sites/kota-studio",
+    "category": "scroll",
+    "tags": [
+      "agency",
+      "portfolio",
+      "horizontal-layout"
+    ],
+    "note": "Check whether a partial next project tile communicates sideways movement without a written hint.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/horizontal-layout/"
+  },
+  {
+    "title": "The Drool Creative Community",
+    "url": "https://www.awwwards.com/sites/the-drool-creative-community",
+    "category": "scroll",
+    "tags": [
+      "community",
+      "profiles",
+      "horizontal-layout"
+    ],
+    "note": "Let a highlighted contributor expand from the rail while preserving the neighbouring positions.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/horizontal-layout/"
+  },
+  {
+    "title": "Asket Kickboxing",
+    "url": "https://www.awwwards.com/sites/asket-kickboxing",
+    "category": "scroll",
+    "tags": [
+      "sport",
+      "depth",
+      "parallax",
+      "filters-and-effects",
+      "typography",
+      "transitions"
+    ],
+    "note": "Test counter-motion between a fast foreground athlete and a slower venue background.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/parallax/"
+  },
+  {
+    "title": "The Shrinking Apartment",
+    "url": "https://www.awwwards.com/sites/the-shrinking-apartment",
+    "category": "scroll",
+    "tags": [
+      "architecture",
+      "scale",
+      "parallax"
+    ],
+    "note": "Keep a fixed floor-plan frame while depth changes communicate a reduction in living area.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/parallax/"
+  },
+  {
+    "title": "Museum of Software Disasters",
+    "url": "https://www.awwwards.com/sites/museum-of-software-disasters",
+    "category": "scroll",
+    "tags": [
+      "museum",
+      "archive",
+      "parallax"
+    ],
+    "note": "Give archive objects different depth speeds while a central timeline stays still.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/parallax/"
+  },
+  {
+    "title": "Sofia Ossman's Little World",
+    "url": "https://www.awwwards.com/sites/sofia-ossmans-little-world",
+    "category": "navigation",
+    "tags": [
+      "portfolio",
+      "world",
+      "unusual-navigation"
+    ],
+    "note": "Explore landmarks as an index, with a conventional list for visitors who already know the destination.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/unusual-navigation/"
+  },
+  {
+    "title": "Creative Matter",
+    "url": "https://www.awwwards.com/sites/creative-matter",
+    "category": "navigation",
+    "tags": [
+      "studio",
+      "spatial",
+      "unusual-navigation",
+      "gestures-interaction",
+      "sound-audio",
+      "experimental"
+    ],
+    "note": "Consider replacing a project grid with a constellation that has a predictable keyboard traversal order.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/unusual-navigation/"
+  },
+  {
+    "title": "Eugenius 3D",
+    "url": "https://www.awwwards.com/sites/eugenius-3d",
+    "category": "navigation",
+    "tags": [
+      "portfolio",
+      "3d",
+      "unusual-navigation"
+    ],
+    "note": "Treat object faces as selectable destinations and provide visible controls outside the canvas.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/unusual-navigation/"
+  },
+  {
+    "title": "Demachi Gadget（出町ガジェット）",
+    "url": "https://www.awwwards.com/sites/demachi-gadget-chu-ting-gazietuto",
+    "category": "navigation",
+    "tags": [
+      "gadget",
+      "interface",
+      "unusual-navigation"
+    ],
+    "note": "Examine a device-inspired menu for the mapping between a physical control and a page action.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/unusual-navigation/"
+  },
+  {
+    "title": "Parikrama",
+    "url": "https://www.awwwards.com/sites/parikrama",
+    "category": "navigation",
+    "tags": [
+      "orbit",
+      "chapter",
+      "unusual-navigation",
+      "film-tv"
+    ],
+    "note": "Try radial chapter selection with an unambiguous active item and a linear alternative.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/unusual-navigation/"
+  },
+  {
+    "title": "ZUI_OS",
+    "url": "https://www.awwwards.com/sites/zui-os-1",
+    "category": "navigation",
+    "tags": [
+      "desktop",
+      "windows",
+      "unusual-navigation"
+    ],
+    "note": "Investigate window-like panels with a clear close action and predictable focus restoration.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/unusual-navigation/"
+  },
+  {
+    "title": "SPOT - The Internet Together",
+    "url": "https://www.awwwards.com/sites/spot-the-internet-together",
+    "category": "navigation",
+    "tags": [
+      "community",
+      "map",
+      "unusual-navigation"
+    ],
+    "note": "Review how a shared visual space could organise participants without disclosing unnecessary information.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/unusual-navigation/"
+  },
+  {
+    "title": "Timah Design — Eras",
+    "url": "https://www.awwwards.com/sites/https-timah-design-eras",
+    "category": "navigation",
+    "tags": [
+      "eras",
+      "timeline",
+      "unusual-navigation"
+    ],
+    "note": "Let visitors jump to an era directly, keeping the chosen period in the URL.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/unusual-navigation/"
+  },
+  {
+    "title": "Shelter Dog Wait Times",
+    "url": "https://www.awwwards.com/sites/shelter-dog-wait-times",
+    "category": "navigation",
+    "tags": [
+      "animals",
+      "data",
+      "unusual-navigation",
+      "data-visualization"
+    ],
+    "note": "Turn a wait-time comparison into a selectable index with each entry accessible by name.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/unusual-navigation/"
+  },
+  {
+    "title": "Noah Cousineau Graphic Design",
+    "url": "https://www.awwwards.com/sites/noah-cousineau-graphic-design",
+    "category": "interactions",
+    "tags": [
+      "portfolio",
+      "drag",
+      "gestures-interaction"
+    ],
+    "note": "Test a draggable portfolio stack with separate tap and drag thresholds.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/gestures-interaction/"
+  },
+  {
+    "title": "METEORA MEDIA",
+    "url": "https://www.awwwards.com/sites/meteora-media",
+    "category": "interactions",
+    "tags": [
+      "media",
+      "swipe",
+      "gestures-interaction",
+      "film-tv"
+    ],
+    "note": "Preserve the vertical scroll path while allowing intentional sideways flicks.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/gestures-interaction/"
+  },
+  {
+    "title": "uixmat",
+    "url": "https://www.awwwards.com/sites/uixmat",
+    "category": "interactions",
+    "tags": [
+      "controls",
+      "inertia",
+      "gestures-interaction",
+      "sound-audio",
+      "experimental"
+    ],
+    "note": "Inspect how a short interrupted drag settles when released before the halfway point.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/gestures-interaction/"
+  },
+  {
+    "title": "The BrAIn",
+    "url": "https://www.awwwards.com/sites/the-brain",
+    "category": "interactions",
+    "tags": [
+      "ai",
+      "pointer",
+      "gestures-interaction",
+      "data-visualization"
+    ],
+    "note": "Compare direct pointer tracking with a slightly delayed secondary layer.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/gestures-interaction/"
+  },
+  {
+    "title": "Ascent Helicopters",
+    "url": "https://www.awwwards.com/sites/ascent-helicopters",
+    "category": "physics",
+    "tags": [
+      "flight",
+      "inertia",
+      "gestures-interaction"
+    ],
+    "note": "Study how camera banking could follow drag velocity and settle without oscillating.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/gestures-interaction/"
+  },
+  {
+    "title": "Adopt, don't shop – Find shelters & prepare for adoption",
+    "url": "https://www.awwwards.com/sites/adopt-dont-shop-find-shelters-prepare-for-adoption",
+    "category": "interactions",
+    "tags": [
+      "shelters",
+      "filters",
+      "gestures-interaction",
+      "filters-and-effects"
+    ],
+    "note": "Keep active filters visible when reopening a shelter listing on a phone.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/gestures-interaction/"
+  },
+  {
+    "title": "Arboresens",
+    "url": "https://www.awwwards.com/sites/arboresens",
+    "category": "physics",
+    "tags": [
+      "botanical",
+      "wind",
+      "gestures-interaction"
+    ],
+    "note": "Test a flexible branch motion whose amplitude increases from the anchored base to the tip.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/gestures-interaction/"
+  },
+  {
+    "title": "Meraia",
+    "url": "https://www.awwwards.com/sites/meraia",
+    "category": "physics",
+    "tags": [
+      "objects",
+      "drag",
+      "gestures-interaction"
+    ],
+    "note": "Project the release velocity of a tossed object and clamp its trajectory inside the stage.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/gestures-interaction/"
+  },
+  {
+    "title": "Greater Industries Labs",
+    "url": "https://www.awwwards.com/sites/greater-industries-labs",
+    "category": "physics",
+    "tags": [
+      "data",
+      "network",
+      "data-visualization"
+    ],
+    "note": "Test a force-directed cluster that settles into a fixed layout once its labels appear.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/data-visualization/"
+  },
+  {
+    "title": "The Website Ecosystem 2027",
+    "url": "https://www.awwwards.com/sites/the-website-ecosystem-2027",
+    "category": "physics",
+    "tags": [
+      "ecosystem",
+      "nodes",
+      "data-visualization"
+    ],
+    "note": "Explore how node attraction can reveal related groups without obscuring names or counts.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/data-visualization/"
+  },
+  {
+    "title": "Biodiversitäts-Monitor Österreich",
+    "url": "https://www.awwwards.com/sites/biodiversitats-monitor-osterreich",
+    "category": "physics",
+    "tags": [
+      "biodiversity",
+      "particles",
+      "data-visualization"
+    ],
+    "note": "Map observation density to points on a geographic plane and retain a numerical summary.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/data-visualization/"
+  },
+  {
+    "title": "Elemental Astro",
+    "url": "https://www.awwwards.com/sites/elemental-astro",
+    "category": "physics",
+    "tags": [
+      "astronomy",
+      "orbit",
+      "data-visualization"
+    ],
+    "note": "Use an orbital path to compare scales, then allow a direct jump to a chosen object.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/data-visualization/"
+  },
+  {
+    "title": "Playback 2026",
+    "url": "https://www.awwwards.com/sites/playback-2026",
+    "category": "physics",
+    "tags": [
+      "recap",
+      "trail",
+      "data-visualization",
+      "microinteractions",
+      "experimental"
+    ],
+    "note": "Consider turning a sequence of events into one continuous trail that can be scrubbed backwards.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/data-visualization/"
+  },
+  {
+    "title": "RUNOUT",
+    "url": "https://www.awwwards.com/sites/runout",
+    "category": "physics",
+    "tags": [
+      "motion",
+      "velocity",
+      "data-visualization",
+      "sound-audio",
+      "microinteractions",
+      "experimental"
+    ],
+    "note": "Compare a continuous velocity curve against a stepped progression through data milestones.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/data-visualization/"
+  },
+  {
+    "title": "Traffic Doctor",
+    "url": "https://www.awwwards.com/sites/traffic-doctor",
+    "category": "physics",
+    "tags": [
+      "transport",
+      "flow",
+      "data-visualization"
+    ],
+    "note": "Explore flow lines whose speed encodes a quantity also expressed with a labelled scale.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/data-visualization/"
+  },
+  {
+    "title": "Sums Labs",
+    "url": "https://www.awwwards.com/sites/sums-labs",
+    "category": "physics",
+    "tags": [
+      "data",
+      "aggregation",
+      "data-visualization"
+    ],
+    "note": "Animate individual marks merging into bins while keeping the axis limits constant.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/data-visualization/"
+  },
+  {
+    "title": "Here be Monsters",
+    "url": "https://www.awwwards.com/sites/here-be-monsters",
+    "category": "physics",
+    "tags": [
+      "ocean",
+      "depth",
+      "data-visualization"
+    ],
+    "note": "Distribute points across depth bands and fade the nearest layer before a collision with the camera.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/data-visualization/"
+  },
+  {
+    "title": "Never Just a Building",
+    "url": "https://www.awwwards.com/sites/never-just-a-building",
+    "category": "physics",
+    "tags": [
+      "architecture",
+      "structure",
+      "data-visualization"
+    ],
+    "note": "Try separating a building into data-bearing floors while preserving a recognisable exterior outline.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/data-visualization/"
+  },
+  {
+    "title": "ERA CHOCOLATE",
+    "url": "https://www.awwwards.com/sites/era-chocolate",
+    "category": "immersive",
+    "tags": [
+      "food",
+      "audio",
+      "sound-audio",
+      "typography",
+      "storytelling"
+    ],
+    "note": "Consider how a delicate break or rustle could reinforce a visual change in texture.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/sound-audio/"
+  },
+  {
+    "title": "The Spark",
+    "url": "https://www.awwwards.com/sites/the-spark-2",
+    "category": "immersive",
+    "tags": [
+      "sound",
+      "trigger",
+      "sound-audio",
+      "transitions",
+      "experimental",
+      "film-tv"
+    ],
+    "note": "Sync one short cue to a precise visual event and suppress repeats during rapid reverse scroll.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/sound-audio/"
+  },
+  {
+    "title": "Premium Sound Solutions",
+    "url": "https://www.awwwards.com/sites/premium-sound-solutions",
+    "category": "immersive",
+    "tags": [
+      "speakers",
+      "spatial",
+      "sound-audio",
+      "microinteractions"
+    ],
+    "note": "Compare a near and distant acoustic perspective with a corresponding change of visual scale.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/sound-audio/"
+  },
+  {
+    "title": "ARTIS: From the Milky Way to a Microbe",
+    "url": "https://www.awwwards.com/sites/artis-from-the-milky-way-to-a-microbe",
+    "category": "immersive",
+    "tags": [
+      "science",
+      "scale",
+      "sound-audio"
+    ],
+    "note": "Plan a continuous zoom between vastly different scales with a restrained change in sound density.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/sound-audio/"
+  },
+  {
+    "title": "Deriva Music",
+    "url": "https://www.awwwards.com/sites/deriva-music",
+    "category": "cinematic",
+    "tags": [
+      "music",
+      "editing",
+      "sound-audio"
+    ],
+    "note": "Map the rhythm of moving image cuts to a visual pulse that remains intelligible in silence.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/sound-audio/"
+  },
+  {
+    "title": "Instinctor Chord",
+    "url": "https://www.awwwards.com/sites/instinctor-chord",
+    "category": "cinematic",
+    "tags": [
+      "sound",
+      "interaction",
+      "sound-audio"
+    ],
+    "note": "Use a gradual build in sound layers to support scene changes without masking interface feedback.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/sound-audio/"
+  },
+  {
+    "title": "Movie Advent",
+    "url": "https://www.awwwards.com/sites/movie-advent",
+    "category": "cinematic",
+    "tags": [
+      "calendar",
+      "story",
+      "sound-audio"
+    ],
+    "note": "Treat a calendar selection as a short scene entrance while keeping completed items recognisable.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/sound-audio/"
+  },
+  {
+    "title": "Junsan Law Firm: Legal Archive",
+    "url": "https://www.awwwards.com/sites/junsan-law-firm-legal-archive",
+    "category": "typography",
+    "tags": [
+      "archive",
+      "law",
+      "unusual-navigation",
+      "typography",
+      "microinteractions"
+    ],
+    "note": "Compare dense index lettering to a large case heading. Preserve the citation hierarchy at narrow widths.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "Jon C. Phillips",
+    "url": "https://www.awwwards.com/sites/jon-c-phillips",
+    "category": "typography",
+    "tags": [
+      "portfolio",
+      "byline",
+      "web-interactive",
+      "typography"
+    ],
+    "note": "Set a personal name as the lead graphic, then check whether the work remains discoverable.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "Oveay.com",
+    "url": "https://www.awwwards.com/sites/oveay-com",
+    "category": "typography",
+    "tags": [
+      "headline",
+      "spacing",
+      "infinite-scroll",
+      "typography",
+      "film-tv"
+    ],
+    "note": "Test compact headline spacing against a wider setting at exactly the same line breaks.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "Kristina Menissov",
+    "url": "https://www.awwwards.com/sites/kristina-menissov",
+    "category": "typography",
+    "tags": [
+      "portrait",
+      "editorial",
+      "typography",
+      "storytelling"
+    ],
+    "note": "Try placing a name beside a portrait with the letter weight matching the image contrast.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "Grumbles Haanan",
+    "url": "https://www.awwwards.com/sites/grumbles-haanan",
+    "category": "typography",
+    "tags": [
+      "identity",
+      "lettering",
+      "typography"
+    ],
+    "note": "Explore one recurring custom letter shape as a recognisable motif across sections.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "Groothandel Claessens",
+    "url": "https://www.awwwards.com/sites/groothandel-claessens",
+    "category": "typography",
+    "tags": [
+      "catalog",
+      "wholesale",
+      "web-interactive",
+      "typography",
+      "microinteractions"
+    ],
+    "note": "Evaluate category titles and quantities at a consistent baseline in a compact ordering view.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "Central Conservation",
+    "url": "https://www.awwwards.com/sites/central-conservation",
+    "category": "typography",
+    "tags": [
+      "cause",
+      "editorial",
+      "typography"
+    ],
+    "note": "Compare the emotional effect of a broad serif headline and a restrained numerical caption.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "Noren",
+    "url": "https://www.awwwards.com/sites/noren",
+    "category": "typography",
+    "tags": [
+      "story",
+      "line-breaks",
+      "typography",
+      "storytelling"
+    ],
+    "note": "Plan independent heading breaks for phone and desktop and preserve the original reading order.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "ARCHECO",
+    "url": "https://www.awwwards.com/sites/archeco",
+    "category": "typography",
+    "tags": [
+      "agency",
+      "grid",
+      "typography"
+    ],
+    "note": "Align project titles and subtitles to a shared grid even when the heading spans two columns.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "Everbright Legacy Law",
+    "url": "https://www.awwwards.com/sites/everbright-legacy-law",
+    "category": "typography",
+    "tags": [
+      "professional",
+      "law",
+      "typography"
+    ],
+    "note": "Test how much character a legal brand can express while leaving service labels immediately readable.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "drape tokyo",
+    "url": "https://www.awwwards.com/sites/drape-tokyo",
+    "category": "typography",
+    "tags": [
+      "fashion",
+      "editorial",
+      "scrolling",
+      "typography"
+    ],
+    "note": "Consider contrasting an oversized collection name with a compact factual product line.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "Milkable",
+    "url": "https://www.awwwards.com/sites/milkable-3",
+    "category": "typography",
+    "tags": [
+      "branding",
+      "scale",
+      "parallax",
+      "typography"
+    ],
+    "note": "Examine the threshold where a playful display face should hand off to a quieter reading face.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "Atmosphera",
+    "url": "https://www.awwwards.com/sites/atmosphera",
+    "category": "typography",
+    "tags": [
+      "atmosphere",
+      "contrast",
+      "typography"
+    ],
+    "note": "Use type weight to create depth before considering shadows or blurred backgrounds.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "Remo",
+    "url": "https://www.awwwards.com/sites/remo",
+    "category": "typography",
+    "tags": [
+      "logo",
+      "display",
+      "typography"
+    ],
+    "note": "Compare the proportions of the opening wordmark with the first line of content.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/typography/"
+  },
+  {
+    "title": "Agrumea Farm",
+    "url": "https://www.awwwards.com/sites/agrumea-farm",
+    "category": "product",
+    "tags": [
+      "agriculture",
+      "food",
+      "product"
+    ],
+    "note": "Plan a progression from the growing environment to the individual ingredient and its packaging.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Lidar Drone Scanning",
+    "url": "https://www.awwwards.com/sites/lidar-drone-scanning",
+    "category": "product",
+    "tags": [
+      "drone",
+      "technology",
+      "product"
+    ],
+    "note": "Explore aerial scale by transitioning from an overhead view to a scan of one surface.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Lacoste Ace Breaker",
+    "url": "https://www.awwwards.com/sites/lacoste-ace-breaker",
+    "category": "product",
+    "tags": [
+      "sport",
+      "fashion",
+      "product"
+    ],
+    "note": "Show how a material flexes in motion, then return to a stable side view for comparison.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Fauna Robotics",
+    "url": "https://www.awwwards.com/sites/fauna-robotics",
+    "category": "product",
+    "tags": [
+      "robotics",
+      "articulation",
+      "product"
+    ],
+    "note": "Identify the joints that carry a movement and allow the visitor to replay the sequence.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "EV2",
+    "url": "https://www.awwwards.com/sites/ev2",
+    "category": "product",
+    "tags": [
+      "mobility",
+      "detail",
+      "product"
+    ],
+    "note": "Keep a product silhouette visible as its feature labels transition between alternate views.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Lightweight",
+    "url": "https://www.awwwards.com/sites/lightweight",
+    "category": "product",
+    "tags": [
+      "engineering",
+      "weight",
+      "product"
+    ],
+    "note": "Communicate lightness with a brief controlled lift and a softer contact shadow.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Weekend Max Mara Holiday Edit",
+    "url": "https://www.awwwards.com/sites/weekend-max-mara-holiday-edit",
+    "category": "product",
+    "tags": [
+      "fashion",
+      "seasonal",
+      "product"
+    ],
+    "note": "Use one recurring holiday motif to connect an editorial photograph to a selectable item.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Meta Ray-Ban Display",
+    "url": "https://www.awwwards.com/sites/meta-ray-ban-display",
+    "category": "product",
+    "tags": [
+      "eyewear",
+      "display",
+      "product"
+    ],
+    "note": "Compare the outward appearance of a wearable to a first-person view of its interface.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Vision by Dandy",
+    "url": "https://www.awwwards.com/sites/vision-by-dandy",
+    "category": "product",
+    "tags": [
+      "health",
+      "hardware",
+      "product"
+    ],
+    "note": "Relate a close-up of an instrument to the step of the workflow where it is used.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Telescope",
+    "url": "https://www.awwwards.com/sites/telescope",
+    "category": "product",
+    "tags": [
+      "optics",
+      "zoom",
+      "product"
+    ],
+    "note": "Test a lens-shaped crop expanding into the subject being viewed.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Capsules®",
+    "url": "https://www.awwwards.com/sites/capsules-r",
+    "category": "product",
+    "tags": [
+      "architecture",
+      "space",
+      "product"
+    ],
+    "note": "Contrast the exterior scale of a compact structure with its interior through a continuous camera move.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Anime.js",
+    "url": "https://www.awwwards.com/sites/anime-js",
+    "category": "product",
+    "tags": [
+      "software",
+      "animation",
+      "product"
+    ],
+    "note": "Show a live motion sample beside one editable parameter and reset both together.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Made With Gsap",
+    "url": "https://www.awwwards.com/sites/made-with-gsap",
+    "category": "product",
+    "tags": [
+      "development",
+      "motion",
+      "product"
+    ],
+    "note": "Test a small interactive demonstration whose input is reversible and whose state can be shared.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Osmo",
+    "url": "https://www.awwwards.com/sites/osmo",
+    "category": "product",
+    "tags": [
+      "toolkit",
+      "design",
+      "product"
+    ],
+    "note": "Use a single live component to connect a library overview with a concrete example.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "ATMOS® Lamp by AYOCIN",
+    "url": "https://www.awwwards.com/sites/atmos-r-lamp-by-ayocin",
+    "category": "product",
+    "tags": [
+      "lighting",
+      "lamp",
+      "product"
+    ],
+    "note": "Change the room illumination with the product state while keeping the control readable.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "YAMA MATCHA",
+    "url": "https://www.awwwards.com/sites/yama-matcha",
+    "category": "product",
+    "tags": [
+      "tea",
+      "packaging",
+      "product"
+    ],
+    "note": "Use a measured transition from ingredient texture to an isolated pack shot.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Girard Perregaux - Casquette",
+    "url": "https://www.awwwards.com/sites/girard-perregaux-casquette",
+    "category": "product",
+    "tags": [
+      "watch",
+      "materials",
+      "product"
+    ],
+    "note": "Plan a movement between dial, case and strap around a common axis with a short hold at each.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "MERRELL Agility Peak 5",
+    "url": "https://www.awwwards.com/sites/merrell-agility-peak-5",
+    "category": "product",
+    "tags": [
+      "shoes",
+      "outdoor",
+      "product"
+    ],
+    "note": "Examine the outsole close-up separately from the shape of the shoe in profile.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_product/"
+  },
+  {
+    "title": "Almada Label",
+    "url": "https://www.awwwards.com/sites/almada-label",
+    "category": "commerce",
+    "tags": [
+      "fashion",
+      "catalog",
+      "ecommerce"
+    ],
+    "note": "Compare product cutouts and editorial looks without altering the shopping grid order.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "Aardvark Book Club",
+    "url": "https://www.awwwards.com/sites/aardvark-book-club",
+    "category": "commerce",
+    "tags": [
+      "books",
+      "subscription",
+      "ecommerce"
+    ],
+    "note": "Present a cover at full scale, then connect it to the correct selection or membership action.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "Bucks Sauce",
+    "url": "https://www.awwwards.com/sites/bucks-sauce",
+    "category": "commerce",
+    "tags": [
+      "food",
+      "packaging",
+      "ecommerce"
+    ],
+    "note": "Link a change of flavour to a package colour and a persistent text label.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "Outfit",
+    "url": "https://www.awwwards.com/sites/outfit",
+    "category": "commerce",
+    "tags": [
+      "apparel",
+      "variants",
+      "ecommerce"
+    ],
+    "note": "Retain the selected size when switching between a styled outfit and individual items.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "Drop Edition",
+    "url": "https://www.awwwards.com/sites/drop-edition",
+    "category": "commerce",
+    "tags": [
+      "collection",
+      "launch",
+      "ecommerce"
+    ],
+    "note": "Give a collection entrance a skippable reveal so returning visitors can reach the products directly.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "CANCAN Furnishings",
+    "url": "https://www.awwwards.com/sites/cancan-furnishings",
+    "category": "commerce",
+    "tags": [
+      "furniture",
+      "scale",
+      "ecommerce"
+    ],
+    "note": "Transition from a room photograph to the selected object with dimensions still available.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "BOMBON ROYAL SWEDISH CANDY",
+    "url": "https://www.awwwards.com/sites/bombon-royal-swedish-candy",
+    "category": "commerce",
+    "tags": [
+      "sweets",
+      "packaging",
+      "ecommerce"
+    ],
+    "note": "Study the balance of colourful packaging against a high-contrast quantity control.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "Oura Ring",
+    "url": "https://www.awwwards.com/sites/oura-ring",
+    "category": "commerce",
+    "tags": [
+      "wearable",
+      "fit",
+      "ecommerce"
+    ],
+    "note": "Make the size guide easy to reach from every product angle and preserve the chosen finish.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "Telepathic Instruments",
+    "url": "https://www.awwwards.com/sites/telepathic-instruments",
+    "category": "commerce",
+    "tags": [
+      "instruments",
+      "audio",
+      "ecommerce"
+    ],
+    "note": "Preview an instrument in use, then return to a silent product detail without losing the selection.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "SPYLT Milk",
+    "url": "https://www.awwwards.com/sites/spylt-milk",
+    "category": "commerce",
+    "tags": [
+      "beverage",
+      "variants",
+      "ecommerce"
+    ],
+    "note": "Tie the moving package to a flavour selector and announce the new selection in text.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "Polène",
+    "url": "https://www.awwwards.com/sites/polene",
+    "category": "commerce",
+    "tags": [
+      "bags",
+      "materials",
+      "ecommerce"
+    ],
+    "note": "Use a close-up to convey texture and a wider view to establish carrying scale.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "P448",
+    "url": "https://www.awwwards.com/sites/p448-1",
+    "category": "commerce",
+    "tags": [
+      "footwear",
+      "color",
+      "ecommerce"
+    ],
+    "note": "Change colour without moving the product baseline or the shopper's chosen size.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "ZETR",
+    "url": "https://www.awwwards.com/sites/zetr",
+    "category": "commerce",
+    "tags": [
+      "hardware",
+      "configuration",
+      "ecommerce"
+    ],
+    "note": "Present finish options against the same light and camera to support an accurate comparison.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "Hopaal",
+    "url": "https://www.awwwards.com/sites/hopaal",
+    "category": "commerce",
+    "tags": [
+      "apparel",
+      "materials",
+      "ecommerce"
+    ],
+    "note": "Connect a material story to a product filter with a clear path back to the catalogue.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/winner_category_ecommerce/"
+  },
+  {
+    "title": "Everwell",
+    "url": "https://www.awwwards.com/sites/everwell",
+    "category": "interactions",
+    "tags": [
+      "wellness",
+      "focus",
+      "microinteractions"
+    ],
+    "note": "Explore a focus cue that stays visible after the pointer leaves a control.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/microinteractions/"
+  },
+  {
+    "title": "Pudding by Houses of Bandra",
+    "url": "https://www.awwwards.com/sites/pudding-by-houses-of-bandra",
+    "category": "interactions",
+    "tags": [
+      "food",
+      "hover",
+      "microinteractions"
+    ],
+    "note": "Match a soft button response to the physical qualities of the featured product.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/microinteractions/"
+  },
+  {
+    "title": "Loud Yak",
+    "url": "https://www.awwwards.com/sites/loud-yak",
+    "category": "interactions",
+    "tags": [
+      "agency",
+      "hover",
+      "microinteractions",
+      "transitions"
+    ],
+    "note": "Test a project name that previews artwork on focus as well as hover.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/microinteractions/"
+  },
+  {
+    "title": "Dazed MENA 100",
+    "url": "https://www.awwwards.com/sites/dazed-mena-100",
+    "category": "interactions",
+    "tags": [
+      "editorial",
+      "profiles",
+      "microinteractions"
+    ],
+    "note": "Consider a thumbnail response that marks the current item in a long numbered index.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/microinteractions/"
+  },
+  {
+    "title": "Beyond the Groove",
+    "url": "https://www.awwwards.com/sites/beyond-the-groove",
+    "category": "interactions",
+    "tags": [
+      "music",
+      "audio",
+      "microinteractions",
+      "transitions"
+    ],
+    "note": "Compare a visual beat indicator with a quieter static state when sound is unavailable.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/microinteractions/"
+  },
+  {
+    "title": "Pellucid Studio",
+    "url": "https://www.awwwards.com/sites/pellucid-studio",
+    "category": "interactions",
+    "tags": [
+      "studio",
+      "work",
+      "microinteractions",
+      "transitions"
+    ],
+    "note": "Preview project media only while the intended target remains active.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/microinteractions/"
+  },
+  {
+    "title": "Birthday Website Maker",
+    "url": "https://www.awwwards.com/sites/birthday-website-maker",
+    "category": "interactions",
+    "tags": [
+      "editor",
+      "creation",
+      "microinteractions"
+    ],
+    "note": "Show each edit in a live sample and provide an immediately reversible action.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/microinteractions/"
+  },
+  {
+    "title": "Ente Rewind 2026",
+    "url": "https://www.awwwards.com/sites/ente-rewind-2026",
+    "category": "interactions",
+    "tags": [
+      "recap",
+      "progress",
+      "microinteractions"
+    ],
+    "note": "Let each milestone acknowledge completion once, including when revisiting a past chapter.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/microinteractions/"
+  },
+  {
+    "title": "Wayfairer",
+    "url": "https://www.awwwards.com/sites/wayfairer",
+    "category": "cinematic",
+    "tags": [
+      "travel",
+      "match-cut",
+      "transitions"
+    ],
+    "note": "Look for a common horizon between scenes and hold it steady during a destination change.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/transitions/"
+  },
+  {
+    "title": "Kim Gordon Designs",
+    "url": "https://www.awwwards.com/sites/kim-gordon-designs",
+    "category": "cinematic",
+    "tags": [
+      "interiors",
+      "transition",
+      "transitions"
+    ],
+    "note": "Transition through a surface detail shared by two rooms to make the spatial jump feel continuous.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/transitions/"
+  },
+  {
+    "title": "PRO ART FILMS",
+    "url": "https://www.awwwards.com/sites/pro-art-films",
+    "category": "cinematic",
+    "tags": [
+      "film",
+      "reel",
+      "film-tv"
+    ],
+    "note": "Examine the moment a thumbnail becomes a full frame and retain the image composition through the cut.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/film-tv/"
+  },
+  {
+    "title": "Frank Elstner",
+    "url": "https://www.awwwards.com/sites/frank-elstner",
+    "category": "cinematic",
+    "tags": [
+      "biography",
+      "archive",
+      "film-tv"
+    ],
+    "note": "Build a biographical sequence around dated stills and one stable narrative anchor.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/film-tv/"
+  },
+  {
+    "title": "Zoo Productions",
+    "url": "https://www.awwwards.com/sites/zoo-productions",
+    "category": "cinematic",
+    "tags": [
+      "studio",
+      "credits",
+      "film-tv"
+    ],
+    "note": "Compare an uninterrupted reel with short credit intervals between projects.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/film-tv/"
+  },
+  {
+    "title": "Shorthunt",
+    "url": "https://www.awwwards.com/sites/shorthunt",
+    "category": "cinematic",
+    "tags": [
+      "film",
+      "browse",
+      "film-tv"
+    ],
+    "note": "Preserve a clear route from a short trailer preview to the selected film's detail.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/film-tv/"
+  },
+  {
+    "title": "Dominik Kostolnik",
+    "url": "https://www.awwwards.com/sites/dominik-kostolnik",
+    "category": "cinematic",
+    "tags": [
+      "director",
+      "portfolio",
+      "film-tv"
+    ],
+    "note": "Study how a director credit and aspect ratio can remain consistent across varied footage.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/film-tv/"
+  },
+  {
+    "title": "11. Production Portfolio",
+    "url": "https://www.awwwards.com/sites/11-production-portfolio",
+    "category": "cinematic",
+    "tags": [
+      "production",
+      "portfolio",
+      "film-tv"
+    ],
+    "note": "Test the first visible frame of each project as a fallback when motion playback is unavailable.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/film-tv/"
+  },
+  {
+    "title": "Michael Bay Studio",
+    "url": "https://www.awwwards.com/sites/michael-bay-studio",
+    "category": "cinematic",
+    "tags": [
+      "studio",
+      "scale",
+      "film-tv"
+    ],
+    "note": "Plan a wide establishing image before the first tight crop to build a sense of scale.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/film-tv/"
+  },
+  {
+    "title": "IVERSON",
+    "url": "https://www.awwwards.com/sites/iverson",
+    "category": "cinematic",
+    "tags": [
+      "documentary",
+      "portrait",
+      "film-tv"
+    ],
+    "note": "Explore the timing of a name reveal around a portrait held briefly in silence.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/film-tv/"
+  },
+  {
+    "title": "Kino Pavasaris",
+    "url": "https://www.awwwards.com/sites/kino-pavasaris",
+    "category": "cinematic",
+    "tags": [
+      "festival",
+      "schedule",
+      "film-tv"
+    ],
+    "note": "Lead from a programme highlight to a specific screening without resetting the chosen date.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/film-tv/"
+  },
+  {
+    "title": "Fox Studio Lot",
+    "url": "https://www.awwwards.com/sites/fox-studio-lot",
+    "category": "cinematic",
+    "tags": [
+      "studio",
+      "location",
+      "film-tv"
+    ],
+    "note": "Use a location overview to establish geography before moving into individual sets.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/film-tv/"
+  },
+  {
+    "title": "BESSINSKI - Immersive Music",
+    "url": "https://www.awwwards.com/sites/bessinski-immersive-music",
+    "category": "cinematic",
+    "tags": [
+      "sound",
+      "light",
+      "film-tv"
+    ],
+    "note": "Consider a long fade between light states tied to an original ambient sound layer.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/film-tv/"
+  },
+  {
+    "title": "Huxley Saga",
+    "url": "https://www.awwwards.com/sites/huxley-saga",
+    "category": "cinematic",
+    "tags": [
+      "chapters",
+      "story",
+      "film-tv"
+    ],
+    "note": "Use a repeated visual motif to mark jumps in time across chapters.",
+    "evidence": "listing",
+    "source": "https://www.awwwards.com/websites/film-tv/"
+  }
+]
